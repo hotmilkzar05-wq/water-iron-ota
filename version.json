@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  6,
-    "patch_label":  "v2.6",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v6.pck",
-    "sha256":  "935bc1a86828a7b6143b53f3175e21237d3294d39d55defe520d6a4393d757cc",
-    "size_bytes":  3073120,
-    "notes_th":  "ลด VRAM แบนเนอร์ 30MB + พักเสียงลูปที่เงียบ + ตัดสคริปต์เก่าออกจาก OTA"
+    "patch_version":  7,
+    "patch_label":  "v2.7",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v7.pck",
+    "sha256":  "c7e1e8c865b366f42f2a2458eabe28a619b9c07bcc810560e70952d911480b5c",
+    "size_bytes":  3102688,
+    "notes_th":  "รีดความเร็ว iOS/CPU/GPU เต็มระบบ + ลดร้อน + โหลดไวขึ้น + แก้บั๊ก QA ครบ"
 }
