@@ -1,9 +1,9 @@
 {
-    "patch_version":  0,
-    "notes_th":  "iOS Cool \u0026 Smooth + ASTC + OTA",
-    "sha256":  "",
-    "size_bytes":  0,
     "base_build":  "2026.12.16-ios-v2",
-    "patch_label":  "v2.0",
-    "pck_url":  ""
+    "patch_version":  1,
+    "patch_label":  "v2.1",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v1.pck",
+    "sha256":  "622b5fbe4fc4e4fedcad404d5fd9bd0aec17318ce3c609240876c0fd7a8dea99",
+    "size_bytes":  3651180,
+    "notes_th":  "รองรับมือถือทุกรุ่น + คีย์บอร์ด + กันเด้งแรมน้อย"
 }
