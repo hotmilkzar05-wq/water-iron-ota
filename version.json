@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  5,
-    "patch_label":  "v2.5",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v5.pck",
-    "sha256":  "43518e9fe1cea94c035629436066babc19aa9a0242b25505db1f6cba6a3fc523",
-    "size_bytes":  3680940,
-    "notes_th":  "แก้ครบชุด A+B: แตะซ้ายจอ/ปุ่มโค้งขวา/กันพลาดกลับค่าย + บอส/หุ่น/คู่หู/วงแดงบันได/ลูกศรบอส"
+    "patch_version":  6,
+    "patch_label":  "v2.6",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v6.pck",
+    "sha256":  "935bc1a86828a7b6143b53f3175e21237d3294d39d55defe520d6a4393d757cc",
+    "size_bytes":  3073120,
+    "notes_th":  "ลด VRAM แบนเนอร์ 30MB + พักเสียงลูปที่เงียบ + ตัดสคริปต์เก่าออกจาก OTA"
 }
