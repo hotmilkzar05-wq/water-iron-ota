@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  3,
-    "patch_label":  "v2.3",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v3.pck",
-    "sha256":  "640c8be0abd4db8506995b9f66b0ac11db35cf64214bded46ae06538044bbfa9",
-    "size_bytes":  3669292,
-    "notes_th":  "อัปเกรดภาพ+HUD ยกชุด + แตะคุย/ล็อกเป้า/กลับค่าย1แตะ + สมดุลเก็บเลเวล"
+    "patch_version":  4,
+    "patch_label":  "v2.4",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v4.pck",
+    "sha256":  "d39e1f47a4bb3911f2b64a1343dec5fbf2318e34c90e3d8eeed84608d5531ac6",
+    "size_bytes":  3669420,
+    "notes_th":  "จำกัดมุมกล้องซูมไกลสุด 8.20 (แบบ 1) ทั้งโลกเปิดและ PvP"
 }
