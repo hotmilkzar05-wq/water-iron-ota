@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  1,
-    "patch_label":  "v2.1",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v1.pck",
-    "sha256":  "622b5fbe4fc4e4fedcad404d5fd9bd0aec17318ce3c609240876c0fd7a8dea99",
-    "size_bytes":  3651180,
-    "notes_th":  "รองรับมือถือทุกรุ่น + คีย์บอร์ด + กันเด้งแรมน้อย"
+    "patch_version":  2,
+    "patch_label":  "v2.2",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v2.pck",
+    "sha256":  "2acdbff70b5e32d0fcee4e534e59f0f2da9b3a46ab6048ccd4c2a9c0d24bc25e",
+    "size_bytes":  3655916,
+    "notes_th":  "แก้ค้าง 409ms โซนน้ำตก + ล้าง Error ฟัน + ย้ายเซฟนอกคอมแบต"
 }
