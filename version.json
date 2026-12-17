@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  16,
-    "patch_label":  "v2.16",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v16.pck",
-    "sha256":  "09e80f8523cac45d45cfc62c0473f381d4f1c50630bd41541ea286c08d322d59",
-    "size_bytes":  3196252,
-    "notes_th":  "Diagnostic build: pinpoints exact Open-World iOS crash step on Login Screen"
+    "patch_version":  17,
+    "patch_label":  "v2.17",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v17.pck",
+    "sha256":  "acd028520971eba0ee23dd1f3fffb6d15acbdeb8c7bfec0f9491761d73ad69da",
+    "size_bytes":  3196732,
+    "notes_th":  "Always-visible diagnostic banner + frame 1..180 \u0026 monster rig trace"
 }
