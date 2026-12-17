@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  18,
-    "patch_label":  "v2.18",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v18.pck",
-    "sha256":  "52bf7e2f854a60adf58619155c9d16c5a0fdc03284bb5893e05af95f3dee8197",
-    "size_bytes":  3260656,
-    "notes_th":  "Fix iOS Open-World crash (bypass base-IPA BootCover ResourceCache lock via v2 modules + full 5-tier MLBB graphics)"
+    "patch_version":  19,
+    "patch_label":  "v2.19",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v19.pck",
+    "sha256":  "4ffaf4320d3d86bf16f56dd499f943dac35ccca99afd3929523fdaa28e38d2a5",
+    "size_bytes":  3261712,
+    "notes_th":  "Camera 15% closer (4.42-6.97) + smooth skill-charge camera lift in Open-World \u0026 PvP 3D"
 }
