@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  8,
-    "patch_label":  "v2.8",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v8.pck",
-    "sha256":  "c87af33f3b8a59251b9d30074c5d552071fe21f0404317280af620850d82d0d2",
-    "size_bytes":  3127448,
-    "notes_th":  "อัปเกรดเน็ต Binary ลดกินเน็ต 96% เร็วขึ้น 10 เท่า + แก้แครชจบแมตช์/สลับแอป + หน้าจอปลุกเซิฟเวอร์ + โหมดชมศึก iPhone ลื่นขึ้น"
+    "patch_version":  9,
+    "patch_label":  "v2.9",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v9.pck",
+    "sha256":  "0fdad4c3bda71ab29b330942f98dc8bd0e0cdd9358e861b7323528fa5d9f5d90",
+    "size_bytes":  3132376,
+    "notes_th":  "ปรับสเกลพลัง PvP ทั้ง Open-World และ 3D 10v10 ให้ใช้พลังจริงจากตัวละคร (คงกฎสมดุล PvP กันวันช็อตครบ 100%) + บอทสเกลตามพลังจริงของห้อง"
 }
