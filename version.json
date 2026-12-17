@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  15,
-    "patch_label":  "v2.15",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v15.pck",
-    "sha256":  "b7c7b8105646c2988df47cb4e4e6a04d5ea54a285db625304efbf83c4beae829",
-    "size_bytes":  3191772,
-    "notes_th":  "Fix iOS Open-World 100%-load crash: Frame-0 fog/glow/scale init, hidden world_root during async load, skip 92% bulk mob prewarm \u0026 clean mobile shaders"
+    "patch_version":  16,
+    "patch_label":  "v2.16",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v16.pck",
+    "sha256":  "09e80f8523cac45d45cfc62c0473f381d4f1c50630bd41541ea286c08d322d59",
+    "size_bytes":  3196252,
+    "notes_th":  "Diagnostic build: pinpoints exact Open-World iOS crash step on Login Screen"
 }
