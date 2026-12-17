@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  13,
-    "patch_label":  "v2.13",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v13.pck",
-    "sha256":  "67cef86381fd19a1f2655c5889bfbc5b39fa34d7e28a0a500a3bda4039802705",
-    "size_bytes":  3185308,
-    "notes_th":  "แก้ความเข้ากันได้ iOS OTA (ลบ class_name ใหม่/enum ซ้ำ + preload ครบ + คุม RAM มอนมือถือปลอดภัย + ซิงก์ 5 ระดับหน้าปก)"
+    "patch_version":  14,
+    "patch_label":  "v2.14",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v14.pck",
+    "sha256":  "2bafa500f3ec14c7fe38e9d1d89d0c3fa03c3254c4b8e140aec0d0c81df720ee",
+    "size_bytes":  3188732,
+    "notes_th":  "แก้หลุดตอนโหลดครบ 100% บน iPhone (Shader ขอบรุ่นมือถือปลอดภัย + ปิดขอบ/Bloom เริ่มต้นไม่ให้ VRAM พุ่ง + ยังเปิดได้สดในปุ่มกราฟิก)"
 }
