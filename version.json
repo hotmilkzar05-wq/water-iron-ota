@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  10,
-    "patch_label":  "v2.10",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v10.pck",
-    "sha256":  "0723071bb0476e950eacf36204c9664e036046655a0058604496182af5b3caf9",
-    "size_bytes":  3162456,
-    "notes_th":  "แก้เลือดหายตอนเลเวลอัปสกิล + ลดแลค 20v20 โหมดภาพสูง (CPU/GPU/VRAM + 24 ไทล์ + รวมต้นไม้ 25 ชังก์) + แก้บั๊ก 11 จุด"
+    "patch_version":  11,
+    "patch_label":  "v2.11",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v11.pck",
+    "sha256":  "1bd3f95d46641368cb28ebb197e2a734ad1c28a9772851bc7737b08d39e18564",
+    "size_bytes":  3159128,
+    "notes_th":  "แก้เคียว/คทาหุ่นแปลงร่างลอย + ตัดระบบเวลาล็อกกลางวันสีทอง + ปิดเงาเรียลไทม์ลดแลค GPU 35-45% (เก็บเงาใต้เท้าไว้)"
 }
