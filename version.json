@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  7,
-    "patch_label":  "v2.7",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v7.pck",
-    "sha256":  "c7e1e8c865b366f42f2a2458eabe28a619b9c07bcc810560e70952d911480b5c",
-    "size_bytes":  3102688,
-    "notes_th":  "รีดความเร็ว iOS/CPU/GPU เต็มระบบ + ลดร้อน + โหลดไวขึ้น + แก้บั๊ก QA ครบ"
+    "patch_version":  8,
+    "patch_label":  "v2.8",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v8.pck",
+    "sha256":  "c87af33f3b8a59251b9d30074c5d552071fe21f0404317280af620850d82d0d2",
+    "size_bytes":  3127448,
+    "notes_th":  "อัปเกรดเน็ต Binary ลดกินเน็ต 96% เร็วขึ้น 10 เท่า + แก้แครชจบแมตช์/สลับแอป + หน้าจอปลุกเซิฟเวอร์ + โหมดชมศึก iPhone ลื่นขึ้น"
 }
