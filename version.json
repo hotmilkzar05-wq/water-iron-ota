@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  12,
-    "patch_label":  "v2.12",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v12.pck",
-    "sha256":  "17e8dce0adc0bf06f80da5cff11f5445e87b43581263449a8421a8d789832a2a",
-    "size_bytes":  3184444,
-    "notes_th":  "ปุ่มตั้งค่ากราฟิกแยกสไตล์ Mobile Legends (5 ระดับ เห็นครบทุกตัว + FPS 30/60/120 แยกอิสระ + 8 สวิตช์สด: ขอบตัวละคร/เงา/HD/กล้อง/จอสั่น/ดาเมจ/VFX/แสดง FPS)"
+    "patch_version":  13,
+    "patch_label":  "v2.13",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v13.pck",
+    "sha256":  "67cef86381fd19a1f2655c5889bfbc5b39fa34d7e28a0a500a3bda4039802705",
+    "size_bytes":  3185308,
+    "notes_th":  "แก้ความเข้ากันได้ iOS OTA (ลบ class_name ใหม่/enum ซ้ำ + preload ครบ + คุม RAM มอนมือถือปลอดภัย + ซิงก์ 5 ระดับหน้าปก)"
 }
