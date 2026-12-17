@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  9,
-    "patch_label":  "v2.9",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v9.pck",
-    "sha256":  "0fdad4c3bda71ab29b330942f98dc8bd0e0cdd9358e861b7323528fa5d9f5d90",
-    "size_bytes":  3132376,
-    "notes_th":  "ปรับสเกลพลัง PvP ทั้ง Open-World และ 3D 10v10 ให้ใช้พลังจริงจากตัวละคร (คงกฎสมดุล PvP กันวันช็อตครบ 100%) + บอทสเกลตามพลังจริงของห้อง"
+    "patch_version":  10,
+    "patch_label":  "v2.10",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v10.pck",
+    "sha256":  "0723071bb0476e950eacf36204c9664e036046655a0058604496182af5b3caf9",
+    "size_bytes":  3162456,
+    "notes_th":  "แก้เลือดหายตอนเลเวลอัปสกิล + ลดแลค 20v20 โหมดภาพสูง (CPU/GPU/VRAM + 24 ไทล์ + รวมต้นไม้ 25 ชังก์) + แก้บั๊ก 11 จุด"
 }
