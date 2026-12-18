@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  26,
-    "patch_label":  "v2.25",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v26.pck",
-    "sha256":  "f7217ca99f7d012c408af4a884c7baf09ee78498dbae88e1931c811c30b1807a",
-    "size_bytes":  3329104,
-    "notes_th":  "อัปเกรดออร่าเปลวพลังงานพลาสมา (สไตล์เดียวกับอาวุธ) ครบทั้ง 5 ชิ้น: อาวุธ · หมวก · เกราะ · รองเท้า · สัตว์เลี้ยง สีสดตรงตามไอเทมทุกชิ้น ขอบตัวละครคมกริ๊บ!"
+    "patch_version":  27,
+    "patch_label":  "v2.26",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v27.pck",
+    "sha256":  "e0815b7000810318064b1bf10630a9162818a5340c3e972de0da60bd785b9166",
+    "size_bytes":  3329136,
+    "notes_th":  "ปรับออร่าทั้ง 5 ชิ้นให้คม กระชับ แผ่รัศมี 360° เปล่งประกายออกจากศูนย์กลางแต่ละไอเทม (ไม่ฟุ้งลงพื้น!) ทั้งอาวุธ · หมวก · เกราะ · รองเท้า · สัตว์เลี้ยง!"
 }
