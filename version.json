@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  25,
-    "patch_label":  "v2.24",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v25.pck",
-    "sha256":  "042d28bf0933aa8bf664874f04dbbec1b973520ef1e30dd6d4c24b3908f577b6",
-    "size_bytes":  3325360,
-    "notes_th":  "ออร่าอาวุธแบบเปลวพลังงานพลาสมา (WeaponFlameHalo) พุ่งออกมานอกขอบอาวุธจริง + ลบคราบเคลือบผิวเก่า + แก้เปลี่ยนอาวุธ/หมวก/ชุด/รองเท้าแล้วสีออร่าเปลี่ยนตามทันที 100% (หมวกเขียว = เขียวมรกตสด!)"
+    "patch_version":  26,
+    "patch_label":  "v2.25",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v26.pck",
+    "sha256":  "f7217ca99f7d012c408af4a884c7baf09ee78498dbae88e1931c811c30b1807a",
+    "size_bytes":  3329104,
+    "notes_th":  "อัปเกรดออร่าเปลวพลังงานพลาสมา (สไตล์เดียวกับอาวุธ) ครบทั้ง 5 ชิ้น: อาวุธ · หมวก · เกราะ · รองเท้า · สัตว์เลี้ยง สีสดตรงตามไอเทมทุกชิ้น ขอบตัวละครคมกริ๊บ!"
 }
