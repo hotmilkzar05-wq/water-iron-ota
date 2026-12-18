@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  22,
+    "patch_version":  23,
     "patch_label":  "v2.22",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v22.pck",
-    "sha256":  "d03dd36712787b6f11ba3affe2d4c169ef8fa2c62181c97a6e431c4f4563b7cb",
-    "size_bytes":  3318512,
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v23.pck",
+    "sha256":  "1e8d539f19208da99727bd93d27fa00396b17fd2438fd166ef44176536f9d82a",
+    "size_bytes":  3318096,
     "notes_th":  "ระบบตีบวกแยกครบ 5 ชิ้น (อาวุธ·หมวก·เกราะ·รองเท้า·สัตว์เลี้ยง) + ออร่าแยกตำแหน่งตามสีไอเทมจริง + แก้ขอบแหว่ง/เส้นซ้อนตอนซูมใกล้เนียนกริ๊บ 100%!"
 }
