@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  27,
-    "patch_label":  "v2.26",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v27.pck",
-    "sha256":  "e0815b7000810318064b1bf10630a9162818a5340c3e972de0da60bd785b9166",
-    "size_bytes":  3329136,
-    "notes_th":  "ปรับออร่าทั้ง 5 ชิ้นให้คม กระชับ แผ่รัศมี 360° เปล่งประกายออกจากศูนย์กลางแต่ละไอเทม (ไม่ฟุ้งลงพื้น!) ทั้งอาวุธ · หมวก · เกราะ · รองเท้า · สัตว์เลี้ยง!"
+    "patch_version":  28,
+    "patch_label":  "v2.27",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v28.pck",
+    "sha256":  "8addbe5397751c44919bcbf83b30e5de8a5d670dbddb8296799ef16c7bbad01c",
+    "size_bytes":  3341916,
+    "notes_th":  "เพิ่มช่องแชทสไตล์ RO + แบนเนอร์ดรอปกลางจอ + เสียงปิ้ง! ของแรร์ดรอป + เหรียญทองเฉพาะตัวเลข + ย่อ !BREAK! + ลบป้ายสถานะบนหัว + แก้สีผม/ชุดอาชีพเคียว"
 }
