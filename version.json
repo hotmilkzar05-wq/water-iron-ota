@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  29,
-    "patch_label":  "v2.28",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v29.pck",
-    "sha256":  "ffdf4a3b36454b3a4835c378c301fe0cf1c040c011292e7061be56d0d0df26e6",
-    "size_bytes":  3344316,
-    "notes_th":  "แก้ช่องแชท RO มือถือให้แตะได้ 100% + ย้ายป้าย FPS และปุ่มกลับค่ายข้างแผนที่เล็กไม่ทับหลอดเลือด + แบนเนอร์กลางจอเฉพาะของแรร์ + กด Enter พิมพ์แชท + เก็บทองตกพื้นอัตโนมัติเมื่อครบเวลา"
+    "patch_version":  30,
+    "patch_label":  "v2.29",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v30.pck",
+    "sha256":  "4c92f3dd0f2da9b5ff094f088450ac9ebc3deb4dc88de03b286189ccea202db4",
+    "size_bytes":  3345276,
+    "notes_th":  "ปรับสมดุลเควสหลักพาแวะโซนน้ำตก Lv.9-15 + บันทึก EXP/เงินเข้าช่องแชท RO ไม่ตกหล่น + รองรับฟอนต์ใหญ่ +20% + แก้จุดเกิดมอนป่าทมิฬ"
 }
