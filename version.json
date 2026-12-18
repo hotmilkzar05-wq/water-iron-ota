@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  23,
-    "patch_label":  "v2.22",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v23.pck",
-    "sha256":  "1e8d539f19208da99727bd93d27fa00396b17fd2438fd166ef44176536f9d82a",
-    "size_bytes":  3318096,
-    "notes_th":  "ระบบตีบวกแยกครบ 5 ชิ้น (อาวุธ·หมวก·เกราะ·รองเท้า·สัตว์เลี้ยง) + ออร่าแยกตำแหน่งตามสีไอเทมจริง + แก้ขอบแหว่ง/เส้นซ้อนตอนซูมใกล้เนียนกริ๊บ 100%!"
+    "patch_version":  24,
+    "patch_label":  "v2.23",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v24.pck",
+    "sha256":  "726f5e241e3a44a9bafcc5794e283d4c24683e34faf734c0fff23c42346e0207",
+    "size_bytes":  3319088,
+    "notes_th":  "แก้เครื่องร้อน/แลคบนโซนภูเขา (ปิดแผ่นหมอกยักษ์ 24 ชั้นบนมือถือ + ตัดน้ำตกเมื่อขึ้นยอดเขา + ลด Shader หน้าผาเหลือ 1-Tap) และแก้สีออร่า 5 ชิ้นให้สดตรงตามสีไอเทมจริง (หมวกเขียว = สีเขียวมรกตสด!)"
 }
