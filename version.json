@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  20,
-    "patch_label":  "v2.20",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v20.pck",
-    "sha256":  "4df2fd6269491e12d156c5ef3cf3a9fc83d18b1305cebff38b4e4f64d77ab9cc",
-    "size_bytes":  3292336,
-    "notes_th":  "ระบบปรับภาพอัตโนมัติ (Auto-Graphics 5 ระดับ), แก้เฟรมเรตตกหลังตีมอน 5 นาที (60 FPS เย็นขึ้น), รวม Draw Calls ลาน PvP -90%, Object Pool สกิล 3D, แบ่งน้ำทะเล 4 แผ่น และลดภาระ CPU/RAM ทั้ง PC และมือถือ!"
+    "patch_version":  21,
+    "patch_label":  "v2.21",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v21.pck",
+    "sha256":  "1960953032c034d9a1574187ee4dc78f4170c6da0ad434e76adb24913ab746c7",
+    "size_bytes":  3309328,
+    "notes_th":  "ออร่าตีบวกแยกชิ้นสไตล์ FlyFF: ตีอาวุธส่องแสงหุ้มอาวุธ+ประกาย (ดาบคู่เรืองแสง 2 มือ!), ตีเกราะส่องแสงหุ้มชุด+ประกายดาว/สายฟ้า+วงรูนใต้เท้า (+7/+10) ทั้ง Open-World และ PvP 3D!"
 }
