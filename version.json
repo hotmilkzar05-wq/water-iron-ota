@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  31,
-    "patch_label":  "v2.30",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v31.pck",
-    "sha256":  "05f54884841058c50704ec2cee18e6838b33f0c8c4fdc29d5e1ea1d58b57c50f",
-    "size_bytes":  3345116,
-    "notes_th":  "ออร่าเปลวไฟพวยพุ่งโปร่งเบาไม่บังตัวละคร + เปิดออร่าตีบวกร่างหุ่นยนต์ปรับสัดส่วนพอดีหุ่น + ลบตัวหนังสือ READY/แปลงร่าง + เอาเงาสัตว์เลี้ยงออก"
+    "patch_version":  32,
+    "patch_label":  "v2.31",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v32.pck",
+    "sha256":  "e05c9f58fbfc95e11fb6bf83017959a1fd7d3eb39ca5d21e6f49948e89fe75c1",
+    "size_bytes":  3345308,
+    "notes_th":  "เพิ่มความชัดและขนาดเปลวไฟหมวก/เกราะ/รองเท้าให้สมระดับ +10 ตัน + ปรับขนาดออร่าสัตว์เลี้ยงให้กระชับพอดีตัว (คงออร่าอาวุธเดิม)"
 }
