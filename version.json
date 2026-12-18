@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  28,
-    "patch_label":  "v2.27",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v28.pck",
-    "sha256":  "8addbe5397751c44919bcbf83b30e5de8a5d670dbddb8296799ef16c7bbad01c",
-    "size_bytes":  3341916,
-    "notes_th":  "เพิ่มช่องแชทสไตล์ RO + แบนเนอร์ดรอปกลางจอ + เสียงปิ้ง! ของแรร์ดรอป + เหรียญทองเฉพาะตัวเลข + ย่อ !BREAK! + ลบป้ายสถานะบนหัว + แก้สีผม/ชุดอาชีพเคียว"
+    "patch_version":  29,
+    "patch_label":  "v2.28",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v29.pck",
+    "sha256":  "ffdf4a3b36454b3a4835c378c301fe0cf1c040c011292e7061be56d0d0df26e6",
+    "size_bytes":  3344316,
+    "notes_th":  "แก้ช่องแชท RO มือถือให้แตะได้ 100% + ย้ายป้าย FPS และปุ่มกลับค่ายข้างแผนที่เล็กไม่ทับหลอดเลือด + แบนเนอร์กลางจอเฉพาะของแรร์ + กด Enter พิมพ์แชท + เก็บทองตกพื้นอัตโนมัติเมื่อครบเวลา"
 }
