@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  33,
-    "patch_label":  "v2.32",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v33.pck",
-    "sha256":  "66ab386a448429e8c5952d2e3c59eeff8fb4b28c754ef41b762056108b7224a4",
-    "size_bytes":  3377564,
-    "notes_th":  "รวมการตั้งค่าทั้งหมดและกราฟิกไว้ในปุ่มตั้งค่าปุ่มเดียวแบบ 5 หมวดหมู่สไตล์ Mobile Legends (ภาพ/เฟรมเรท, การควบคุม, เสียง, หน้าจอ/แชท, ระบบ/โหมด)"
+    "patch_version":  34,
+    "patch_label":  "v2.33",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v34.pck",
+    "sha256":  "adb4e2fda1e8a3da2dc75c3820bd1fa1cbe9827420bbab76da4946102f9a16f8",
+    "size_bytes":  3423452,
+    "notes_th":  "แผนที่ใหม่: แดนหิมะเหมันต์ ต่อจากหุบเขามรกตทางเหนือผ่านสะพานเหมันต์ (ต้นมะพร้าว มะละกอ กล้วยคลุมหิมะ มอน Lv.21-29 บอสยักษ์น้ำแข็ง Lv.30) + ลบตัวเลือกมุมกล้องสูง"
 }
