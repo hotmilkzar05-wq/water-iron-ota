@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  37,
-    "patch_label":  "v2.36",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v37.pck",
-    "sha256":  "965bde505d8e5cd39258bdfabd1ca6f83963416e560d26be5400ec8aef049839",
-    "size_bytes":  3442908,
-    "notes_th":  "ปรับงานสีแดนหิมะสมจริง: อิกลูลายก้อนหิมะ · มะละกอ/มะพร้าว/เสาวาร์ปเคลือบหิมะ · ประตูบอสน้ำแข็งลำแสงจากฟ้า \u0026 วังวนหมุนวน"
+    "patch_version":  38,
+    "patch_label":  "v2.37",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v38.pck",
+    "sha256":  "1b91ac627425d99b85bb98945dcd314427470de3907c62edb3ac81001e0ed75e",
+    "size_bytes":  3446140,
+    "notes_th":  "ประตูบอสน้ำแข็งโหมดโหด (เขี้ยวคริสตัลดำ · หลุมดำ · นัยน์ตาแดง · เสาสายฟ้าพายุ) + แก้ไฟกองไฟ/ประตูเปิด-ปิดเอง"
 }
