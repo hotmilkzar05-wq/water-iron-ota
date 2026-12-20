@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  45,
-    "patch_label":  "v2.44",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v45.pck",
-    "sha256":  "7c81616a62282f9255c76ccdb7fd052a8aa4f4213ec9267db80397e906e35c1a",
-    "size_bytes":  6422124,
-    "notes_th":  "จัดระยะห่างต้นไม้ที่ซ้อนกันทั้ง 4 โซน (Part 3-6) ให้โล่งและเป็นระเบียบ"
+    "patch_version":  46,
+    "patch_label":  "v2.45",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v46.pck",
+    "sha256":  "4bd1be990836674c48bdaca9663f96426d5eaa6948e227a01ca40021c258ddad",
+    "size_bytes":  5808780,
+    "notes_th":  "ตัดลำต้น 2D ออกเหลือเฉพาะพุ่มใบล้วนบนลำต้น 3D + แก้ต้นไผ่ซากุระซ้อนกันและลำต้นลอยครบ 4 โซน"
 }
