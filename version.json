@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  39,
-    "patch_label":  "v2.38",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v39.pck",
-    "sha256":  "43c024e25a35025b58209e4171610d53b5a0286a11e4756c2b94a5608663c587",
-    "size_bytes":  3452764,
-    "notes_th":  "แต่งบรรยากาศแดนหิมะ: หิมะตกโปรยปราย (GPU) · ม่านแสงเหนือ Aurora · หมอกเย็นเลียดพื้น · สะเก็ดไฟกองไฟอิกลู"
+    "patch_version":  40,
+    "patch_label":  "v2.39",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v40.pck",
+    "sha256":  "4d32f41759958a8bac9cb7b8accaf4479be59cc7ef7f2e53b4ae1516af78328c",
+    "size_bytes":  3499612,
+    "notes_th":  "ขยายโซน Part 4 หุบเขาเพลิงเหมืองโบราณ + แก้บั๊ก 22 จุด + ปรับสีโซนหิมะและลาวาให้สบายตา"
 }
