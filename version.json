@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  36,
-    "patch_label":  "v2.35",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v36.pck",
-    "sha256":  "6495cd86ed97cc83664b510d51fdd46ba22370e71953e9807585e615517b8696",
-    "size_bytes":  3433340,
-    "notes_th":  "แก้บั๊กทั่วเกม: แบนเนอร์ของแรร์/การ์ดเควสมือถือไม่ซ้อน UI · แก้รัศมีกันมอนบอส · รีไซส์หน้าตั้งค่า · แสงจันทร์ลำต้นไม้หิมะ \u0026 เคลียร์คิววาร์ป Waystone"
+    "patch_version":  37,
+    "patch_label":  "v2.36",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v37.pck",
+    "sha256":  "965bde505d8e5cd39258bdfabd1ca6f83963416e560d26be5400ec8aef049839",
+    "size_bytes":  3442908,
+    "notes_th":  "ปรับงานสีแดนหิมะสมจริง: อิกลูลายก้อนหิมะ · มะละกอ/มะพร้าว/เสาวาร์ปเคลือบหิมะ · ประตูบอสน้ำแข็งลำแสงจากฟ้า \u0026 วังวนหมุนวน"
 }
