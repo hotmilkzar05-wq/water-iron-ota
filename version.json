@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  38,
-    "patch_label":  "v2.37",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v38.pck",
-    "sha256":  "1b91ac627425d99b85bb98945dcd314427470de3907c62edb3ac81001e0ed75e",
-    "size_bytes":  3446140,
-    "notes_th":  "ประตูบอสน้ำแข็งโหมดโหด (เขี้ยวคริสตัลดำ · หลุมดำ · นัยน์ตาแดง · เสาสายฟ้าพายุ) + แก้ไฟกองไฟ/ประตูเปิด-ปิดเอง"
+    "patch_version":  39,
+    "patch_label":  "v2.38",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v39.pck",
+    "sha256":  "43c024e25a35025b58209e4171610d53b5a0286a11e4756c2b94a5608663c587",
+    "size_bytes":  3452764,
+    "notes_th":  "แต่งบรรยากาศแดนหิมะ: หิมะตกโปรยปราย (GPU) · ม่านแสงเหนือ Aurora · หมอกเย็นเลียดพื้น · สะเก็ดไฟกองไฟอิกลู"
 }
