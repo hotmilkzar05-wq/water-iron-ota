@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  40,
-    "patch_label":  "v2.39",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v40.pck",
-    "sha256":  "4d32f41759958a8bac9cb7b8accaf4479be59cc7ef7f2e53b4ae1516af78328c",
-    "size_bytes":  3499612,
-    "notes_th":  "ขยายโซน Part 4 หุบเขาเพลิงเหมืองโบราณ + แก้บั๊ก 22 จุด + ปรับสีโซนหิมะและลาวาให้สบายตา"
+    "patch_version":  41,
+    "patch_label":  "v2.40",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v41.pck",
+    "sha256":  "534045690e744538f916e7cd009d76b194f383f98a075390f5b5604c9e5708f0",
+    "size_bytes":  3539900,
+    "notes_th":  "ขยายโซน Part 5 หุบเขาซากุระหมอกเมฆ + ใช้ภาพวาด Ghibli จริงใน atlas + ขยายพื้นถึง Z=-88 + แก้บั๊กและ FPS"
 }
