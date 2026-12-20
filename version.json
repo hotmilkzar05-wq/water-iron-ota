@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  35,
-    "patch_label":  "v2.34",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v35.pck",
-    "sha256":  "ce5b9c836c4ca1e6269acb7dd0c78ac90866004e65a230174912385f40a1637d",
-    "size_bytes":  3432188,
-    "notes_th":  "กลางวันสีสดใส + โซนหิมะมืดแบบขั้วโลก · ลานพักอิกลู Safe Zone ที่ 2 · แก้บั๊กบอส Lv.30/ป้ายล่าค่าหัวหิมะ/ดรอป \u0026 ซ่อนฉากข้ามโซน"
+    "patch_version":  36,
+    "patch_label":  "v2.35",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v36.pck",
+    "sha256":  "6495cd86ed97cc83664b510d51fdd46ba22370e71953e9807585e615517b8696",
+    "size_bytes":  3433340,
+    "notes_th":  "แก้บั๊กทั่วเกม: แบนเนอร์ของแรร์/การ์ดเควสมือถือไม่ซ้อน UI · แก้รัศมีกันมอนบอส · รีไซส์หน้าตั้งค่า · แสงจันทร์ลำต้นไม้หิมะ \u0026 เคลียร์คิววาร์ป Waystone"
 }
