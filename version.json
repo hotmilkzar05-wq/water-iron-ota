@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  43,
-    "patch_label":  "v2.42",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v43.pck",
-    "sha256":  "2272a2d87e8cf94fef2cc738438251fc01bd325c644e069221e30061a5aa5ef5",
-    "size_bytes":  3548028,
-    "notes_th":  "Game Feel ขั้นที่ 1: ระบบ Pity ดรอปหินหลอม + เสาแสงดรอป 3 ระดับ + จอสั่นของแรร์ + หลอด EXP เรืองแสงเมื่อเกิน 85%"
+    "patch_version":  44,
+    "patch_label":  "v2.43",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v44.pck",
+    "sha256":  "8ca5fa747708a7981025bab928824a2596750a08896053d0578fe3aed8ee1b36",
+    "size_bytes":  6422476,
+    "notes_th":  "Part 6 เกาะปะการัง + สะพานวน NW + ต้นไม้ Ghibli ลำต้น 3D 4 โซน + ปรับพื้นทรายและกระโจม"
 }
