@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  44,
-    "patch_label":  "v2.43",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v44.pck",
-    "sha256":  "8ca5fa747708a7981025bab928824a2596750a08896053d0578fe3aed8ee1b36",
-    "size_bytes":  6422476,
-    "notes_th":  "Part 6 เกาะปะการัง + สะพานวน NW + ต้นไม้ Ghibli ลำต้น 3D 4 โซน + ปรับพื้นทรายและกระโจม"
+    "patch_version":  45,
+    "patch_label":  "v2.44",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v45.pck",
+    "sha256":  "7c81616a62282f9255c76ccdb7fd052a8aa4f4213ec9267db80397e906e35c1a",
+    "size_bytes":  6422124,
+    "notes_th":  "จัดระยะห่างต้นไม้ที่ซ้อนกันทั้ง 4 โซน (Part 3-6) ให้โล่งและเป็นระเบียบ"
 }
