@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  41,
-    "patch_label":  "v2.40",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v41.pck",
-    "sha256":  "534045690e744538f916e7cd009d76b194f383f98a075390f5b5604c9e5708f0",
-    "size_bytes":  3539900,
-    "notes_th":  "ขยายโซน Part 5 หุบเขาซากุระหมอกเมฆ + ใช้ภาพวาด Ghibli จริงใน atlas + ขยายพื้นถึง Z=-88 + แก้บั๊กและ FPS"
+    "patch_version":  42,
+    "patch_label":  "v2.41",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v42.pck",
+    "sha256":  "ec1672f47143341cee9a132198d3e1f8f1c7316141ba397274a39af9ce7f9eff",
+    "size_bytes":  3546556,
+    "notes_th":  "เพิ่มปุ่มวาร์ปด่วนทั้ง 5 โซน (ท่าเรือมรกต / น้ำตก / หิมะ / ลาวา / ซากุระ)"
 }
