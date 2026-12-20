@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  42,
-    "patch_label":  "v2.41",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v42.pck",
-    "sha256":  "ec1672f47143341cee9a132198d3e1f8f1c7316141ba397274a39af9ce7f9eff",
-    "size_bytes":  3546556,
-    "notes_th":  "เพิ่มปุ่มวาร์ปด่วนทั้ง 5 โซน (ท่าเรือมรกต / น้ำตก / หิมะ / ลาวา / ซากุระ)"
+    "patch_version":  43,
+    "patch_label":  "v2.42",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v43.pck",
+    "sha256":  "2272a2d87e8cf94fef2cc738438251fc01bd325c644e069221e30061a5aa5ef5",
+    "size_bytes":  3548028,
+    "notes_th":  "Game Feel ขั้นที่ 1: ระบบ Pity ดรอปหินหลอม + เสาแสงดรอป 3 ระดับ + จอสั่นของแรร์ + หลอด EXP เรืองแสงเมื่อเกิน 85%"
 }
