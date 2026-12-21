@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  51,
-    "patch_label":  "v2.50",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v51.pck",
-    "sha256":  "1f5c988086d29d8aba8c011d8d05a6f7c064b4703138b8c3e8df4aee7d8ea8bf",
-    "size_bytes":  8979952,
-    "notes_th":  "Part 5 ซากุระ 10/10: แก้กำแพงหน้าผาบังสะพาน/ศาลาชา + แบนเนอร์ถูก + ใบไม้เขียวสดใส + ศาลาทาทามิ/ชุดชา/โคมแขวน + สระบัวใสพร้อมใบบัว 12 กอ + โทริอิคานโค้ง/เชือก shimenawa/วงรูนซากุระ + ไผ่หยกและเก้าอี้สวน"
+    "patch_version":  52,
+    "patch_label":  "v2.51",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v52.pck",
+    "sha256":  "f53d4075b7a70c64c01f1516d87b773934b53b8d24767cbab669ee3e33e0b234",
+    "size_bytes":  8980848,
+    "notes_th":  "กู้หน้าผาน้ำตก Part 2 + แก้ NaN shader วงรูน + ดอกบัวหลวงชมพูจริงแนบน้ำใส + โคมติดชายคา + เชือกเกลียว shimenawa \u0026 กระดาษ shide + ขยายแบนเนอร์ไม่ล้นกรอบ + แยกพร็อพไม่ชน/ไม่ขวางทาง + cache shader ซากุระ"
 }
