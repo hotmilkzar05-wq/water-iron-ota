@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  52,
-    "patch_label":  "v2.51",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v52.pck",
-    "sha256":  "f53d4075b7a70c64c01f1516d87b773934b53b8d24767cbab669ee3e33e0b234",
-    "size_bytes":  8980848,
-    "notes_th":  "กู้หน้าผาน้ำตก Part 2 + แก้ NaN shader วงรูน + ดอกบัวหลวงชมพูจริงแนบน้ำใส + โคมติดชายคา + เชือกเกลียว shimenawa \u0026 กระดาษ shide + ขยายแบนเนอร์ไม่ล้นกรอบ + แยกพร็อพไม่ชน/ไม่ขวางทาง + cache shader ซากุระ"
+    "patch_version":  53,
+    "patch_label":  "v2.52",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v53.pck",
+    "sha256":  "d1667cf268f5375712b36541a0fcde1b0a5361ecb43d7861e7bcef7e5579ab0d",
+    "size_bytes":  8981200,
+    "notes_th":  "แก้กำแพงล่องหนผ่าครึ่งโซนซากุระ เปิดทางเข้าสะพานแดงให้โล่งชัด ย้ายเสาวาร์ปกับของเกะกะ ฝังโคนต้นไม้กันลอย แก้รูนเสาวาร์ปไม่ให้ลอยขาว และเพิ่มสีทองเสาวาร์ปทะเลทราย"
 }
