@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  50,
-    "patch_label":  "v2.49",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v50.pck",
-    "sha256":  "b6b5cebe4c101474c76565dfcf3713d0760ca6325262321efb14484f7c73b646",
-    "size_bytes":  8967280,
-    "notes_th":  "Part 1-2 วงรูน/ผลึก/เต็นท์/ผลไม้ด้าน + แก้มะพร้าว/มะละกอตัดขอบตรง + OTA PNG loader + โซนหิมะ Part 3 Showcase (ต้นไม้ยักษ์/Flora2/แคมป์/ธง/นกอาร์กติก) + แก้สะพานทะเลทราย-ปะการัง"
+    "patch_version":  51,
+    "patch_label":  "v2.50",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v51.pck",
+    "sha256":  "1f5c988086d29d8aba8c011d8d05a6f7c064b4703138b8c3e8df4aee7d8ea8bf",
+    "size_bytes":  8979952,
+    "notes_th":  "Part 5 ซากุระ 10/10: แก้กำแพงหน้าผาบังสะพาน/ศาลาชา + แบนเนอร์ถูก + ใบไม้เขียวสดใส + ศาลาทาทามิ/ชุดชา/โคมแขวน + สระบัวใสพร้อมใบบัว 12 กอ + โทริอิคานโค้ง/เชือก shimenawa/วงรูนซากุระ + ไผ่หยกและเก้าอี้สวน"
 }
