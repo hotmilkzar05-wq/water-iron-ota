@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  54,
-    "patch_label":  "v2.53",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v54.pck",
-    "sha256":  "566e303e80a5c5604b386876b7654d22c86bd72ad96176b7ee35de1b21a88c0e",
-    "size_bytes":  8982704,
-    "notes_th":  "เฟส A ระบบร่วมทุกโซน: X-ray ขอบแสงนุ่มสีฟ้าไข่มุก ไม่ติดมั่วในที่โล่ง, ลำต้นโค้ง S-curve พร้อมรากแผ่แนบดิน 4 แฉกและกิ่งโค้งธรรมชาติ, และรูนเสาวาร์ป 8 หน้าฝังแนบเหลี่ยมเสาเป๊ะ"
+    "patch_version":  55,
+    "patch_label":  "v2.54",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v55.pck",
+    "sha256":  "294de13f5c957560fde6b31bf069eafccced208e5fc72a29d566a4e7bd437d0e",
+    "size_bytes":  8991248,
+    "notes_th":  "เฟส B ซากุระ: คานโค้งโทริอิชิ้นเดียวพร้อมตราหยกและม่านมิติชมพู-หยก, ชายคาศาลาลาดเอียงจริง, ถาด/กาน้ำชามีพวยกาและไอน้ำ, ฐานหินหัวสะพานเรียบเสมอพื้น, สีซากุระสดไม่เพี้ยนแปะก๊วย, ปลาคาร์ป 4 ตัวในสระบัว (WebGL2/GLES3 ปลอดภัย) และกันกระพริบกลีบดอกบนมือถือ"
 }
