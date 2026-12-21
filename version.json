@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  53,
-    "patch_label":  "v2.52",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v53.pck",
-    "sha256":  "d1667cf268f5375712b36541a0fcde1b0a5361ecb43d7861e7bcef7e5579ab0d",
-    "size_bytes":  8981200,
-    "notes_th":  "แก้กำแพงล่องหนผ่าครึ่งโซนซากุระ เปิดทางเข้าสะพานแดงให้โล่งชัด ย้ายเสาวาร์ปกับของเกะกะ ฝังโคนต้นไม้กันลอย แก้รูนเสาวาร์ปไม่ให้ลอยขาว และเพิ่มสีทองเสาวาร์ปทะเลทราย"
+    "patch_version":  54,
+    "patch_label":  "v2.53",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v54.pck",
+    "sha256":  "566e303e80a5c5604b386876b7654d22c86bd72ad96176b7ee35de1b21a88c0e",
+    "size_bytes":  8982704,
+    "notes_th":  "เฟส A ระบบร่วมทุกโซน: X-ray ขอบแสงนุ่มสีฟ้าไข่มุก ไม่ติดมั่วในที่โล่ง, ลำต้นโค้ง S-curve พร้อมรากแผ่แนบดิน 4 แฉกและกิ่งโค้งธรรมชาติ, และรูนเสาวาร์ป 8 หน้าฝังแนบเหลี่ยมเสาเป๊ะ"
 }
