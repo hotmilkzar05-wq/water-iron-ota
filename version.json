@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  58,
-    "patch_label":  "v2.57",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v58.pck",
-    "sha256":  "5f77522bfd0995b4b687a30f9d9b016c61da5e5950c1db6e3cf0720dc3949492",
-    "size_bytes":  8868884,
-    "notes_th":  "ซากุระ 10/10 + ลดขนาดแพตช์ ~2.6 MB: เปิดลานบอสโทริอิโล่ง, X-ray เพื่อนร่วมทีม, ม้านั่งศาลเจ้าจิโซนั่งได้จริง [E]/[F], เอาขอนไม้หน้าศาลาออก, ย้ายต้นไม้เข้า culling root, ปลาคาร์ปชัดขึ้น, กัน NaN บนเสาแสง, ลบ PNG เก่า+ลดขนาด atlas"
+    "patch_version":  59,
+    "patch_label":  "v2.58",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v59.pck",
+    "sha256":  "287f81169d29fbbf7724079d626630ce8684d89025166bd02c7e25a08cf3ed6f",
+    "size_bytes":  8870708,
+    "notes_th":  "ลดความร้อนมือถือขั้น 1: แก้สวิตช์ตั้งค่ากราฟิก/เงา/ลดแสงเอฟเฟกต์, ลด FPS ตอนพับแอป/เปิดหน้าต่าง, ปิด Ally X-Ray บนมือถือระดับต่ำ-กลาง, ย้ายการคำนวณแสงใบไม้ไป vertex, ลดหมอก/ลำแสงซ้อน และถอด discard อนุภาค"
 }
