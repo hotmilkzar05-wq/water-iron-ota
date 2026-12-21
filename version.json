@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  48,
-    "patch_label":  "v2.47",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v48.pck",
-    "sha256":  "415d1cc98d8b81ae2f63b8f90e279b02a13a1c499500a6a1c03a7061b391bbc6",
-    "size_bytes":  6791084,
-    "notes_th":  "วาด Atlas พุ่มใบแบบโค้งซุ้ม (arch cutout) ใหม่ทั้ง 4 โซน เหมือน Part 1-2 เป๊ะ + ซ้อน 2 ชั้นบนลำต้น 3D ฟูหนาไม่มีรอยแหว่ง"
+    "patch_version":  49,
+    "patch_label":  "v2.48",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v49.pck",
+    "sha256":  "556c935d9c7f8bbc89b70fda3d21fef36cdd519737117297f2719cb7b640b173",
+    "size_bytes":  7516920,
+    "notes_th":  "Part 7 ทะเลทรายสุริยัน \u0026 โอเอซิสโบราณ + 2 สะพานวน SW + Atlas พุ่มใบซุ้มโค้ง + แก้บั๊กครบ 8 จุด"
 }
