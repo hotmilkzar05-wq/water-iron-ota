@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  57,
-    "patch_label":  "v2.56",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v57.pck",
-    "sha256":  "0747f707a94f1e930137c6c53a697f397d03141c2112539a2b95d5cd7603cfb5",
-    "size_bytes":  11585952,
-    "notes_th":  "แก้บั๊กครบ 9 จุดโซนซากุระ: ซิงก์แสงกลางคืนใต้พุ่มซากุระ, กันสะพาน/หิมะแวบหายตรงรอยต่อ (46 FPS กลางสะพาน!), ขยับหินก้าวทางแยกสระบัวพ้นแนวชน, ขยับพุ่มไม้พ้นรั้วไผ่, ขยาย collider ม้านั่งป่าไผ่, เปิด mipmaps แผนภาพช่อใบ, ตรงตำแหน่งกองกลีบและแสงเทียนศาลเจ้าจิโซ"
+    "patch_version":  58,
+    "patch_label":  "v2.57",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v58.pck",
+    "sha256":  "5f77522bfd0995b4b687a30f9d9b016c61da5e5950c1db6e3cf0720dc3949492",
+    "size_bytes":  8868884,
+    "notes_th":  "ซากุระ 10/10 + ลดขนาดแพตช์ ~2.6 MB: เปิดลานบอสโทริอิโล่ง, X-ray เพื่อนร่วมทีม, ม้านั่งศาลเจ้าจิโซนั่งได้จริง [E]/[F], เอาขอนไม้หน้าศาลาออก, ย้ายต้นไม้เข้า culling root, ปลาคาร์ปชัดขึ้น, กัน NaN บนเสาแสง, ลบ PNG เก่า+ลดขนาด atlas"
 }
