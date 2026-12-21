@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  49,
-    "patch_label":  "v2.48",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v49.pck",
-    "sha256":  "556c935d9c7f8bbc89b70fda3d21fef36cdd519737117297f2719cb7b640b173",
-    "size_bytes":  7516920,
-    "notes_th":  "Part 7 ทะเลทรายสุริยัน \u0026 โอเอซิสโบราณ + 2 สะพานวน SW + Atlas พุ่มใบซุ้มโค้ง + แก้บั๊กครบ 8 จุด"
+    "patch_version":  50,
+    "patch_label":  "v2.49",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v50.pck",
+    "sha256":  "b6b5cebe4c101474c76565dfcf3713d0760ca6325262321efb14484f7c73b646",
+    "size_bytes":  8967280,
+    "notes_th":  "Part 1-2 วงรูน/ผลึก/เต็นท์/ผลไม้ด้าน + แก้มะพร้าว/มะละกอตัดขอบตรง + OTA PNG loader + โซนหิมะ Part 3 Showcase (ต้นไม้ยักษ์/Flora2/แคมป์/ธง/นกอาร์กติก) + แก้สะพานทะเลทราย-ปะการัง"
 }
