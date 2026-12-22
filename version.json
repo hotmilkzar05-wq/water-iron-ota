@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  63,
-    "patch_label":  "v2.62",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v63.pck",
-    "sha256":  "d25a52b770ad48de67b73be13cc5727c4af5924fc0ad350d1a129b2b4b5d99ff",
-    "size_bytes":  9568996,
-    "notes_th":  "อัปเกรดทะเลทราย \u0026 โอเอซิส (Part 7) มาตรฐานลำต้นจริงก่อน-พุ่มใบล้วน: ต้นปาล์มอินทผาลัม/อาเคเชีย/ทามาริสก์ใหม่, แก้ลายอิฐโผล่ใต้ทรายให้เนียน, สร้างศาลาบาซาร์โอเอซิสใหม่, ปรับวงแหวนประตูสุริยันเป็นทองสำริด และลำแสง cull_back"
+    "patch_version":  64,
+    "patch_label":  "v2.63",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v64.pck",
+    "sha256":  "78c0bf3c4bf53292a15ff7431b4f405b0a791094017fe9045f83695c7af4edc2",
+    "size_bytes":  9570564,
+    "notes_th":  "รอบที่ 1: แก้กิ่งต้นอะคาเซียและง่ามบอนไซปะการัง, ย้ายต้นไม้โซนหิมะ/ลาวาเข้ากรุ๊ปโซน, ปรับกล้อง KEEP_HEIGHT และจำกัดขอบจอ PvP ให้ยุติธรรม, ลบ discard ในพาร์ติเคิลมือถือ, ซิงก์ไฟล์ตั้งค่ากราฟิก และลบภาพเก่าที่ไม่ได้ใช้"
 }
