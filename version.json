@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  62,
-    "patch_label":  "v2.61",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v62.pck",
-    "sha256":  "b8d2d75a98f742d3cfe4caa17a4ff5c0b455125a943cc5bb4eca5fc31fe57ce2",
-    "size_bytes":  8938484,
-    "notes_th":  "แก้ต้นไม้กิ่งคู่ขาดท่อนทั้งซากุระและเกาะปะการัง + ปรับมุมมองกล้องอัตโนมัติเท่ากันทุกหน้าจอ (ความกว้าง 11.8m เท่า iPhone 12 Pro Max ทั้งมือถือทุกรุ่น iPad และ PC ทุกขนาดทั้ง Open-World และ PvP)"
+    "patch_version":  63,
+    "patch_label":  "v2.62",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v63.pck",
+    "sha256":  "d25a52b770ad48de67b73be13cc5727c4af5924fc0ad350d1a129b2b4b5d99ff",
+    "size_bytes":  9568996,
+    "notes_th":  "อัปเกรดทะเลทราย \u0026 โอเอซิส (Part 7) มาตรฐานลำต้นจริงก่อน-พุ่มใบล้วน: ต้นปาล์มอินทผาลัม/อาเคเชีย/ทามาริสก์ใหม่, แก้ลายอิฐโผล่ใต้ทรายให้เนียน, สร้างศาลาบาซาร์โอเอซิสใหม่, ปรับวงแหวนประตูสุริยันเป็นทองสำริด และลำแสง cull_back"
 }
