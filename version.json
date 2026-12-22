@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  60,
-    "patch_label":  "v2.59",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v60.pck",
-    "sha256":  "bb6bebc6d9d1bb8fd127ec28331cc1274fa1eb6b6d38fb9e6ce508911f3bb890",
-    "size_bytes":  8871892,
-    "notes_th":  "ลดความร้อนมือถือขั้น 2: FPS Guard ลดเพดานฉุกเฉิน 60→45→30, จำกัดไฟ OmniLight มือถือ (2/3) และความละเอียดจอใหญ่, ปิดเงาดวงอาทิตย์มือถือ \u0026 ถอดเงาพร็อพ, ใช้ noise LUT ในประตูมิติ Rift, ลดคำนวณปลาคาร์ป/พื้นซากุระ และลดความถี่วาด HUD ตอนยืนนิ่ง"
+    "patch_version":  61,
+    "patch_label":  "v2.60",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v61.pck",
+    "sha256":  "bea5251e52e74a33bb5b096524b8998582e1fa59097b4fd346285e4ee722734a",
+    "size_bytes":  8936916,
+    "notes_th":  "อัปเกรดเกาะปะการัง (Part 6) มาตรฐานลำต้นจริงก่อน-พุ่มใบล้วน: Atlas พุ่มใบใหม่, ต้นไม้ชายฝั่ง 3 ชนิดใหม่ + พุ่มดอกไม้, แก้พื้นทรายลายซิกแซกและแสงสะท้อนจ้า, สร้างศาลาค่ายชาวประมงหลังคาผ้าใบใหม่ พร้อมเปิดลานซากวิหารสมุทรโล่ง"
 }
