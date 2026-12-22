@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  59,
-    "patch_label":  "v2.58",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v59.pck",
-    "sha256":  "287f81169d29fbbf7724079d626630ce8684d89025166bd02c7e25a08cf3ed6f",
-    "size_bytes":  8870708,
-    "notes_th":  "ลดความร้อนมือถือขั้น 1: แก้สวิตช์ตั้งค่ากราฟิก/เงา/ลดแสงเอฟเฟกต์, ลด FPS ตอนพับแอป/เปิดหน้าต่าง, ปิด Ally X-Ray บนมือถือระดับต่ำ-กลาง, ย้ายการคำนวณแสงใบไม้ไป vertex, ลดหมอก/ลำแสงซ้อน และถอด discard อนุภาค"
+    "patch_version":  60,
+    "patch_label":  "v2.59",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v60.pck",
+    "sha256":  "bb6bebc6d9d1bb8fd127ec28331cc1274fa1eb6b6d38fb9e6ce508911f3bb890",
+    "size_bytes":  8871892,
+    "notes_th":  "ลดความร้อนมือถือขั้น 2: FPS Guard ลดเพดานฉุกเฉิน 60→45→30, จำกัดไฟ OmniLight มือถือ (2/3) และความละเอียดจอใหญ่, ปิดเงาดวงอาทิตย์มือถือ \u0026 ถอดเงาพร็อพ, ใช้ noise LUT ในประตูมิติ Rift, ลดคำนวณปลาคาร์ป/พื้นซากุระ และลดความถี่วาด HUD ตอนยืนนิ่ง"
 }
