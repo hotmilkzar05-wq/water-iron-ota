@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  69,
-    "patch_label":  "v2.68",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v69.pck",
-    "sha256":  "df240f72220bea534f412a3fe8f8652fab9ee4d19d1d45a0546bc7a153afe60b",
-    "size_bytes":  9695044,
-    "notes_th":  "รอบ A เพิ่มความลื่นไหลไม่ลดคุณภาพภาพ: ซ่อนฝนตอนแดดออก, ลบ discard ในเอฟเฟกต์โปร่งแสง 12 จุด, ปรับ ground decal 4 จุดเป็น cull_back และปิดเงา BatchMM บนมือถือ"
+    "patch_version":  70,
+    "patch_label":  "v2.69",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v70.pck",
+    "sha256":  "872a239dfbc02c75b6efb8e8f8ee5b9d4856f68ac30de0fe8f4dd99e46b9ac35",
+    "size_bytes":  9134588,
+    "notes_th":  "แก้ง่ามต้นซากุระและคอรัล 2 กิ่งให้ฝังใต้ดินไร้รอยตัด/ช่องโหว่, ปรับสีเปลือกซากุระให้อุ่นชัดไม่ดำจม, ตัดภาพอากาเว่แยกไฟล์ลดขนาด OTA ~547KB และ VRAM -4.7MB, ปิดเงา BatchMM บนมือถือครบทุกกลุ่ม"
 }
