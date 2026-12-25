@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  83,
-    "patch_label":  "v2.82",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v83.pck",
-    "sha256":  "8488f162563cf4ca77ed8776764e8db73f2d1851d05956b153bf33058e3f6cad",
-    "size_bytes":  9537888,
-    "notes_th":  "อัปเกรดโซน Sakura Highlands: ขยายฐานหินรองคอสะพานให้เนียน, ลดแสงโคมกระดาษให้อุ่น, เติมต้นซากุระต้อนรับหัวสะพาน และปิดจุดนำทาง BFS ครบ 100% ทุกโซน (37 โหนด)"
+    "patch_version":  84,
+    "patch_label":  "v2.83",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v84.pck",
+    "sha256":  "559bd8a459368a2a6ed5fab82b556eaf939d6370510ac51343f8135259714e03",
+    "size_bytes":  9541984,
+    "notes_th":  "Map 6/6 Part 1-2 Core: Harbor props \u0026 Je Mint offset, warm amber Waterfall/Mountain/Lagoon lanterns, lower Stair A vines, organic Dark Jungle amethyst clusters, Coral barrel rock \u0026 Desert E Bridge sightline"
 }
