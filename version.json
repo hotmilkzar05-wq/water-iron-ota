@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  71,
-    "patch_label":  "v2.70",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v71.pck",
-    "sha256":  "e855b3afd6391f7b8f58dd9c7cc11c44e9e38710b8a6c69cd21c45ede94a01e6",
-    "size_bytes":  8534736,
-    "notes_th":  "อัปเกรดต้นไม้โซนหิมะ (Part 3 Frostpeak) ทั้ง 4 ชนิดเป็นลำต้น 3D + ใบ RGBA cluster (foliage_part3_frost_clusters.png) ลบไฟล์เก่า 2 แผ่น ลดขนาด OTA ~578KB และ VRAM -7.6MB ปรับเปลือกสนหินชนวนให้เห็นลายชัดไม่ดำจม"
+    "patch_version":  72,
+    "patch_label":  "v2.71",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v72.pck",
+    "sha256":  "10b9170c4cfb5cef364fa93d41fd117e859874e8684227a32917ec209df6259b",
+    "size_bytes":  9518176,
+    "notes_th":  "อัปเกรดต้นไม้โซนน้ำตก (Part 2 Waterfall) ทั้ง 4 ชนิด (หลิว, ซีดาร์, เมเปิล, เฟิร์นยักษ์) เป็นมาตรฐานลำต้น 3D + ใบ RGBA cluster (foliage_part2_valley_clusters.png) ลบไฟล์เก่าออกแล้ว ครบทุกโซนทั้งโลก!"
 }
