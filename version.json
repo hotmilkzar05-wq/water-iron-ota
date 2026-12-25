@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  88,
-    "patch_label":  "v2.87",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v88.pck",
-    "sha256":  "21114cf10581b6cedaed907e336432b3546f90bd265b51f4e7f4ef227a335e17",
-    "size_bytes":  9553824,
-    "notes_th":  "Audit Round 3: hardware-compressed .ctex foliage unless OTA mounted (TEX_MB 65.9-\u003e62.5, VRAM 92.1-\u003e89.5 MB), fix ally X-Ray silhouette for surface_override \u0026 ShaderMaterial, cache prev_xr outline dups, remove dead _sh_head_halo shader, prevent PvP switch free heal/CD reset"
+    "patch_version":  89,
+    "patch_label":  "v2.88",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v89.pck",
+    "sha256":  "a5e3ffb2b887e630fe2a2548998ae047557f1791efd4c6b43d50d5a7cf08f345",
+    "size_bytes":  9557056,
+    "notes_th":  "Map Round A Landmarks: warm gunmetal Harbor cauldron \u0026 amber flame, woven sailcloth, carved snow-brick Frost Igloo, smooth snow-to-Sakura blend \u0026 framing blossoms, living NPC Lung Chang \u0026 wooden skiff at Coral Camp"
 }
