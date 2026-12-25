@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  82,
-    "patch_label":  "v2.81",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v82.pck",
-    "sha256":  "05c4496d8d9c7763ea5d595dfb20a17709d300473ee2fb63038f951940465b46",
-    "size_bytes":  9537312,
-    "notes_th":  "อัปเกรดโซน Desert Oasis: ปิด P0 สะพานสุดท้าย Desert E Bridge (ครบ 8/8 สะพาน!), เติมไหดินเผา/กรวดหินทราย/กออะกาเวรอบลานโอเอซิส, ฝังพื้นเต็นท์ลึกขึ้น, ลดแสงโคมทอง และเพิ่มจุดนำทาง BFS"
+    "patch_version":  83,
+    "patch_label":  "v2.82",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v83.pck",
+    "sha256":  "8488f162563cf4ca77ed8776764e8db73f2d1851d05956b153bf33058e3f6cad",
+    "size_bytes":  9537888,
+    "notes_th":  "อัปเกรดโซน Sakura Highlands: ขยายฐานหินรองคอสะพานให้เนียน, ลดแสงโคมกระดาษให้อุ่น, เติมต้นซากุระต้อนรับหัวสะพาน และปิดจุดนำทาง BFS ครบ 100% ทุกโซน (37 โหนด)"
 }
