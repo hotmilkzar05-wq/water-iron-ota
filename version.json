@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  77,
-    "patch_label":  "v2.76",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v77.pck",
-    "sha256":  "4544c0ae0520dd33cc29424bd2c361eb63f15f363613dc59fb0a41c8570e45af",
-    "size_bytes":  9523520,
-    "notes_th":  "ปั้นทรงซากุระกิ่งคู่ (arch==2) แบบบอนไซอสมมาตรใหม่ + ยกโทนเปลือกซากุระ sk=6 ให้ละมุนและลดความหนาเส้นขอบ"
+    "patch_version":  78,
+    "patch_label":  "v2.77",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v78.pck",
+    "sha256":  "6d361df9e2e403bf6393fc42dfbba6fee6d658c37f6074da1f5e263ecf14d51b",
+    "size_bytes":  9526048,
+    "notes_th":  "เพิ่มปุ่มเลือกขนาดศึก PvP โลกเปิดแบบกดตรงๆ (ปิด/1v1/3v3/5v5/10v10/20v20) ในหน้าตั้งค่า \u003e ระบบ \u0026 โหมด และอัปเดตธงศึกประลอง"
 }
