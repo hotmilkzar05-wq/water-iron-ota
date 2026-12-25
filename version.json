@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  80,
-    "patch_label":  "v2.79",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v80.pck",
-    "sha256":  "76f62217bb6de5d112da9158dde1386e7188f419ff882eb31de90db8b142f98b",
-    "size_bytes":  9533728,
-    "notes_th":  "อัปเกรดโซน Frostpeak: ท่อนไม้นั่งสีอบอุ่น+หิมะเกาะ (เลิกดำทึบ), ย้ายโกเลม Lv.28 พ้นท่อนไม้, สะพานไม้เคลือบน้ำแข็ง+โคมไอซ์บลู, เปิดทางมองเห็น SE และเติมเนินหิมะ+ผลึกน้ำแข็งรอบลานบัลลังก์"
+    "patch_version":  81,
+    "patch_label":  "v2.80",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v81.pck",
+    "sha256":  "81e1bbf924fe0082fe3dc0d9e93e7421c804c78b450f33c483aa6ef0faaec3ee",
+    "size_bytes":  9534848,
+    "notes_th":  "อัปเกรดโซน Coral Archipelago: เปิดทาง P0 ปากสะพานทั้ง 2 ฝั่ง (เอาเสาผูกเรือกลางทางออก+แบ่งราวท่าเรือ+ขยับเต็นท์ชาวประมง), ลดแสงโคม, เติมพุ่มดอกไม้ชายหาดฝั่งซ้าย และเพิ่มจุดนำทาง BFS"
 }
