@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  79,
-    "patch_label":  "v2.78",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v79.pck",
-    "sha256":  "1178f8aa52ce0d2876ab8eaca43ac53d5c306af41e116bd5179b62aae705ffcb",
-    "size_bytes":  9529824,
-    "notes_th":  "อัปเกรดโซน Ember Basin เต็มรูปแบบ: ลาวา Voronoi แมกมาระอุ, ตัดเส้นนีออนบนพื้น, โคมไฟอำพัน, เปิดทาง NW Loop + แกะช่องเขา, เคลียร์ Ember Bridge, แก้ต้นไม้บังแคมป์ และเพิ่มจุดนำทาง BFS"
+    "patch_version":  80,
+    "patch_label":  "v2.79",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v80.pck",
+    "sha256":  "76f62217bb6de5d112da9158dde1386e7188f419ff882eb31de90db8b142f98b",
+    "size_bytes":  9533728,
+    "notes_th":  "อัปเกรดโซน Frostpeak: ท่อนไม้นั่งสีอบอุ่น+หิมะเกาะ (เลิกดำทึบ), ย้ายโกเลม Lv.28 พ้นท่อนไม้, สะพานไม้เคลือบน้ำแข็ง+โคมไอซ์บลู, เปิดทางมองเห็น SE และเติมเนินหิมะ+ผลึกน้ำแข็งรอบลานบัลลังก์"
 }
