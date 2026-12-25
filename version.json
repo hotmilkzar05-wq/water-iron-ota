@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  72,
-    "patch_label":  "v2.71",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v72.pck",
-    "sha256":  "10b9170c4cfb5cef364fa93d41fd117e859874e8684227a32917ec209df6259b",
-    "size_bytes":  9518176,
-    "notes_th":  "อัปเกรดต้นไม้โซนน้ำตก (Part 2 Waterfall) ทั้ง 4 ชนิด (หลิว, ซีดาร์, เมเปิล, เฟิร์นยักษ์) เป็นมาตรฐานลำต้น 3D + ใบ RGBA cluster (foliage_part2_valley_clusters.png) ลบไฟล์เก่าออกแล้ว ครบทุกโซนทั้งโลก!"
+    "patch_version":  73,
+    "patch_label":  "v2.72",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v73.pck",
+    "sha256":  "9364a489c4d314f28b42c9383443bb27a49b72a23300c171886f686e1b971549",
+    "size_bytes":  9520704,
+    "notes_th":  "ขั้น 1 แก้บั๊ก P0: ซุ้มประตูอิกลูหิมะมีมิติ+ย้ายลังไม้/กองฟืนพร้อมเงา AO, กันตกสระน้ำตก, แก้ฝาหน้าตัดและฐานขอนไม้หน้าบอสหิมะ, ฝังหินริมน้ำโอเอซิส, เพิ่มหินมอสกลืนฐานประตูมิติป่าลึก"
 }
