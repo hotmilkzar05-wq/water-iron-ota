@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  86,
-    "patch_label":  "v2.85",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v86.pck",
-    "sha256":  "762fc8bba4ddd7dfdd46ca810f90386ab79dc3b14b8b378052ae706d9f422bb4",
-    "size_bytes":  9546368,
-    "notes_th":  "Audit Round 1: 8/8 bridges blocked_pts=0 (NW Loop clear), flush Ember abutments, clear Desert Portal Acacia, separate Je Mint/chest \u0026 sync quest NPC coords, PvP 8-bridge/7-biome guards, Part 5-7 signpost [E], south cull camp/pier, OTA SHA/pending safety, cache clear"
+    "patch_version":  87,
+    "patch_label":  "v2.86",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v87.pck",
+    "sha256":  "6e6e3993d419f1aa72de4b53047d557f36e2e38bce04eaced87a5558a6b42bbc",
+    "size_bytes":  9553536,
+    "notes_th":  "Audit Round 2 Art Rescue: Frost Throne boss clear \u0026 banners wider, Volcanic Forge Hearth at Ember Camp, fishing net \u0026 crates at Coral Camp, Sun Temple stepped dais \u0026 solar vortex, aged Sakura red rail, softer +10 hero aura"
 }
