@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  85,
-    "patch_label":  "v2.84",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v85.pck",
-    "sha256":  "adcda515e09686ca0d107fdb6d3be0495ed22c1afdf057c60de516d766997418",
-    "size_bytes":  9542016,
-    "notes_th":  "Final Audit \u0026 Perf: tighter off-screen biome culling (+9 to +33 FPS across 8 zones, Frost Throne OBJ 4513-\u003e2552), softer emerald-teal nav arrows/ring \u0026 refined +10 hero aura/shield dome, verified 16/16 routes \u0026 7/7 BFS"
+    "patch_version":  86,
+    "patch_label":  "v2.85",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v86.pck",
+    "sha256":  "762fc8bba4ddd7dfdd46ca810f90386ab79dc3b14b8b378052ae706d9f422bb4",
+    "size_bytes":  9546368,
+    "notes_th":  "Audit Round 1: 8/8 bridges blocked_pts=0 (NW Loop clear), flush Ember abutments, clear Desert Portal Acacia, separate Je Mint/chest \u0026 sync quest NPC coords, PvP 8-bridge/7-biome guards, Part 5-7 signpost [E], south cull camp/pier, OTA SHA/pending safety, cache clear"
 }
