@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  75,
-    "patch_label":  "v2.74",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v75.pck",
-    "sha256":  "b9e44a684d394e19b0c7d3de64c505fdfafafb8cc9a74aa2b636d09c19955e16",
-    "size_bytes":  9522624,
-    "notes_th":  "ขั้น 3 ยกระดับศิลป์ฉาก: หลังคาผ้าใบลายทางฟ้า-ครีมกระโจมคอรัล+เปลือกบอนไซทะเลสีอุ่น, ลาวาเอมเบอร์แบบรอยแยกแม็กม่า+เกาะหินบะซอลต์, เนินหิมะล้อมอิกลู, ลดแสงฟุ้งประตูมิติป่าลึก"
+    "patch_version":  76,
+    "patch_label":  "v2.75",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v76.pck",
+    "sha256":  "23f8fc2b8f44b306a41d34d69c7e5f371380b54a8214f135740513eaa5702359",
+    "size_bytes":  9523264,
+    "notes_th":  "ขั้น 4 ลดสเป็ก+เก็บกวาด P2: ลบเทกซ์เจอร์เปลือกไม้ไม่ใช้ 4 ไฟล์ (7.56MB), เพิ่ม visibility_range_end ให้หญ้าและลำต้นไกลกล้องบนมือถือ/Low/Medium"
 }
