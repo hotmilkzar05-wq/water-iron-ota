@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  87,
-    "patch_label":  "v2.86",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v87.pck",
-    "sha256":  "6e6e3993d419f1aa72de4b53047d557f36e2e38bce04eaced87a5558a6b42bbc",
-    "size_bytes":  9553536,
-    "notes_th":  "Audit Round 2 Art Rescue: Frost Throne boss clear \u0026 banners wider, Volcanic Forge Hearth at Ember Camp, fishing net \u0026 crates at Coral Camp, Sun Temple stepped dais \u0026 solar vortex, aged Sakura red rail, softer +10 hero aura"
+    "patch_version":  88,
+    "patch_label":  "v2.87",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v88.pck",
+    "sha256":  "21114cf10581b6cedaed907e336432b3546f90bd265b51f4e7f4ef227a335e17",
+    "size_bytes":  9553824,
+    "notes_th":  "Audit Round 3: hardware-compressed .ctex foliage unless OTA mounted (TEX_MB 65.9-\u003e62.5, VRAM 92.1-\u003e89.5 MB), fix ally X-Ray silhouette for surface_override \u0026 ShaderMaterial, cache prev_xr outline dups, remove dead _sh_head_halo shader, prevent PvP switch free heal/CD reset"
 }
