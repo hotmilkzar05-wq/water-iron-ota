@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  74,
-    "patch_label":  "v2.73",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v74.pck",
-    "sha256":  "5f0c46b2ac12309df4a69ce40d94231026e3e02e02a4f556fe03e4f4f5374022",
-    "size_bytes":  9520832,
-    "notes_th":  "ขั้น 2 เปิดมุมมอง+UI+เปลือกไม้: เปิดช่องสายตาประตูโทริอิซากุระและลานกลีบดอก, ย้ายต้นไม้บังสะพานเอมเบอร์/ราวสะพานน้ำตก, ปรับเปลือกซากุระ-แปะก๊วย-คอรัล-ทามาริสก์ให้อุ่นชัด, แยกชื่อ มินต์ vs เจ๊มิ้น และขยับลุงสมชาย, แก้ชื่อโซนทางขึ้นเขา"
+    "patch_version":  75,
+    "patch_label":  "v2.74",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v75.pck",
+    "sha256":  "b9e44a684d394e19b0c7d3de64c505fdfafafb8cc9a74aa2b636d09c19955e16",
+    "size_bytes":  9522624,
+    "notes_th":  "ขั้น 3 ยกระดับศิลป์ฉาก: หลังคาผ้าใบลายทางฟ้า-ครีมกระโจมคอรัล+เปลือกบอนไซทะเลสีอุ่น, ลาวาเอมเบอร์แบบรอยแยกแม็กม่า+เกาะหินบะซอลต์, เนินหิมะล้อมอิกลู, ลดแสงฟุ้งประตูมิติป่าลึก"
 }
