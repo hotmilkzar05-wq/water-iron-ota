@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  76,
-    "patch_label":  "v2.75",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v76.pck",
-    "sha256":  "23f8fc2b8f44b306a41d34d69c7e5f371380b54a8214f135740513eaa5702359",
-    "size_bytes":  9523264,
-    "notes_th":  "ขั้น 4 ลดสเป็ก+เก็บกวาด P2: ลบเทกซ์เจอร์เปลือกไม้ไม่ใช้ 4 ไฟล์ (7.56MB), เพิ่ม visibility_range_end ให้หญ้าและลำต้นไกลกล้องบนมือถือ/Low/Medium"
+    "patch_version":  77,
+    "patch_label":  "v2.76",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v77.pck",
+    "sha256":  "4544c0ae0520dd33cc29424bd2c361eb63f15f363613dc59fb0a41c8570e45af",
+    "size_bytes":  9523520,
+    "notes_th":  "ปั้นทรงซากุระกิ่งคู่ (arch==2) แบบบอนไซอสมมาตรใหม่ + ยกโทนเปลือกซากุระ sk=6 ให้ละมุนและลดความหนาเส้นขอบ"
 }
