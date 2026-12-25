@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  84,
-    "patch_label":  "v2.83",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v84.pck",
-    "sha256":  "559bd8a459368a2a6ed5fab82b556eaf939d6370510ac51343f8135259714e03",
-    "size_bytes":  9541984,
-    "notes_th":  "Map 6/6 Part 1-2 Core: Harbor props \u0026 Je Mint offset, warm amber Waterfall/Mountain/Lagoon lanterns, lower Stair A vines, organic Dark Jungle amethyst clusters, Coral barrel rock \u0026 Desert E Bridge sightline"
+    "patch_version":  85,
+    "patch_label":  "v2.84",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v85.pck",
+    "sha256":  "adcda515e09686ca0d107fdb6d3be0495ed22c1afdf057c60de516d766997418",
+    "size_bytes":  9542016,
+    "notes_th":  "Final Audit \u0026 Perf: tighter off-screen biome culling (+9 to +33 FPS across 8 zones, Frost Throne OBJ 4513-\u003e2552), softer emerald-teal nav arrows/ring \u0026 refined +10 hero aura/shield dome, verified 16/16 routes \u0026 7/7 BFS"
 }
