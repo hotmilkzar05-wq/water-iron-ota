@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  89,
-    "patch_label":  "v2.88",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v89.pck",
-    "sha256":  "a5e3ffb2b887e630fe2a2548998ae047557f1791efd4c6b43d50d5a7cf08f345",
-    "size_bytes":  9557056,
-    "notes_th":  "Map Round A Landmarks: warm gunmetal Harbor cauldron \u0026 amber flame, woven sailcloth, carved snow-brick Frost Igloo, smooth snow-to-Sakura blend \u0026 framing blossoms, living NPC Lung Chang \u0026 wooden skiff at Coral Camp"
+    "patch_version":  90,
+    "patch_label":  "v2.89",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v90.pck",
+    "sha256":  "c808980b6752e118b62310ca58e4b1e210c013ec0663e97856f974369da9ba61",
+    "size_bytes":  9562144,
+    "notes_th":  "Map Round B: add 28 monsters across Ember (Lv.31-39), Sakura (Lv.41-49), Coral (Lv.51-59) \u0026 Desert (Lv.61-69) -\u003e 80 total, 0 MB extra VRAM, all 28 verified clear"
 }
