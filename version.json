@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  102,
-    "patch_label":  "v3.13",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v102.pck",
-    "sha256":  "1b3f2573553cf42e91bce6d7cddf5fdb1c0d32e446b8025550605db092f847f1",
-    "size_bytes":  26951828,
-    "notes_th":  "อัปเดตชุดเพิ่มความลื่นมือถือเต็มรูปแบบ (โหลดโลกเปิดแบบ Time-slice ไม่ค้างตอน 24%, ลด VRAM ดันเจี้ยน/หน้าโหลด, ลดภาระ GPU พื้นดิน \u0026 อนุภาค, เร่งความลื่น PvP 10v10 + Thermal Guard)"
+    "patch_version":  103,
+    "patch_label":  "v4.00",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v103.pck",
+    "sha256":  "1c145fde919ecdb376a57687da5d9480bf482be4dc2b9593ec727f6b7b4c6374",
+    "size_bytes":  29515572,
+    "notes_th":  "Gold Master 9.84/10 (v4.00): ครบ 16 โซนโอเพนฟีลด์ (Z9-Z15 ภูเขาเมฆา +22 ม. \u0026 ปราสาท Albion) + โซน 16 ดันเจี้ยน PvP ข้ามฝั่ง 76x56 ม. 3 เลน 20v20 + 16/16 บอสดันเจี้ยนไม่ซ้ำพร้อมเฟส 2 โกรธคลั่งและ 8 ผังห้องบอส + HUD ไร้ซ้อนทับ 0% + มือถือ iPhone 12 ลื่นสุด (VRAM 111.5-116.3 MB, 2D DC 139, ORPH 0)"
 }
