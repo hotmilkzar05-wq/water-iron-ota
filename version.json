@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  91,
-    "patch_label":  "v2.90",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v91.pck",
-    "sha256":  "f73e1322f5202bebbada0580384b10419247a21cb567804b198e1848d0438dc7",
-    "size_bytes":  9562432,
-    "notes_th":  "จัดระยะเสาไม้เพลิงและบอนไซปะการัง + กันป้ายชื่อ NPC และตัวเลขดาเมจทับแถบ HUD ด้านบน (ผ่านสะพาน 8/8, คะแนนศิลป์ 4.78→5.77/10)"
+    "patch_version":  92,
+    "patch_label":  "v2.91",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v92.pck",
+    "sha256":  "1bd8ee498b7d395eda83b21546287fee9fdf3c677bb92890bf2d4ab81d201cc0",
+    "size_bytes":  9570144,
+    "notes_th":  "รอบ D+E: สร้างเตาหลอมศิลาอัคนีใหม่, แก้สไลม์ดำ (Atlas 32→1024px), กันป้ายชื่อทับ HUD แบบกล่องข้อความเต็ม, เคลียร์เฟิร์นหน้าอิกลู/ต้นไม้บังสะพานลาวาและซุ้มประตูสุริยะ, เรือประมงปะการังหัวแหลมพร้อมพาย, ปรับมอนให้ตรงโซน (สะพาน 8/8, มอน 80/80 BAD=0, คะแนนศิลป์ 5.77→6.00/10)"
 }
