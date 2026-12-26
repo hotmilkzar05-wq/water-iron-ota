@@ -1,9 +1,9 @@
 {
-    "base_build": "2026.12.16-ios-v2",
-    "patch_version": 100,
-    "patch_label": "v3.11",
-    "pck_url": "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v100.pck",
-    "sha256": "c1dd67cfbe2811a67f516b3f55f71b047c1cfacf4cdaf2b40ca6e2ee132b6d68",
-    "size_bytes": 26946100,
-    "notes_th": "อัปเดตใหญ่ Path C v3 Masterwork (ครบ 16 โซน + 16 ดันเจี้ยน + 8 โซนโลกเปิด 63 โมเดล Blender + Normal Map + อนุภาค GPU) พร้อมแก้บั๊กครบ 39 จุด (ปุ่ม [F] โซน 16, บอสดันเจี้ยน 16 ดัน, ปุ่มวาร์ปมือถือ/แคมป์, PvP 3D Arena, มือถือ 60/120 FPS)"
+    "base_build":  "2026.12.16-ios-v2",
+    "patch_version":  101,
+    "patch_label":  "v3.12",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v101.pck",
+    "sha256":  "9f40f46d34f36134c166b2e97d857093a65f537cd13c32b7935bc23dcad211e9",
+    "size_bytes":  26946740,
+    "notes_th":  "แก้ด่วนอาการค้างจอสีเทาบน iPhone/Android ทุกรุ่น + เพิ่มความลื่นมือถือ (ปิด Outline 2 รอบ \u0026 Normal Map ในโหมดมือถือ, ล้างแคช VRAM โซน 9-16/ดันเจี้ยน, หยุดลูป Open World ตอนอยู่ในดันเจี้ยน)"
 }
