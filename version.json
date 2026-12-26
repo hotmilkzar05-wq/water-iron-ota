@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  96,
-    "patch_label":  "v2.95",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v96.pck",
-    "sha256":  "39ebb250fa987e360057aba54b7b9838c2b7092de5c41a7e85f0ea171ee8f51b",
-    "size_bytes":  11999272,
-    "notes_th":  "เฟส A: ยกระดับลานบัลลังก์น้ำแข็ง (ลานหินน้ำแข็ง+เสาไฟ 4 ต้น+คริสตัล+แก้สามเหลี่ยมขาว), อิกลูหิมะ (ลบมะพร้าว/แก้คำบรรยาย), ลาวาภูเขาไฟ+แสงสะท้อนสะพาน+ค่ายเตาหลอม, ฟองคลื่นริมน้ำตก, ทั่งเหล็กท่าเรือ (8/8 สะพาน, 80/80 มอน BAD=0)"
+    "patch_version":  97,
+    "patch_label":  "v2.96",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v97.pck",
+    "sha256":  "81adc7e80c518a44045af4848f1432d54a4e2b45e52904ef46b8ddff00e282f8",
+    "size_bytes":  12008328,
+    "notes_th":  "เฟส B: โซน 9-16 และดันเจี้ยนทั้ง 16 แห่งเล่น/สู้จริงได้แล้ว (ฮีโร่+มินต์+สกิล+มอนสเตอร์จริง, ยึดธงปราสาท Albion โซน 15, กฎเกิด-ออกข้ามฝั่ง A-B เกราะ 5 วิ + กด [F] ออกโซน 16, ซ่อนป้าย NPC แคมป์หลัก, คืนค่ามอน 80 ตัวสมบูรณ์)"
 }
