@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  97,
-    "patch_label":  "v2.96",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v97.pck",
-    "sha256":  "81adc7e80c518a44045af4848f1432d54a4e2b45e52904ef46b8ddff00e282f8",
-    "size_bytes":  12008328,
-    "notes_th":  "เฟส B: โซน 9-16 และดันเจี้ยนทั้ง 16 แห่งเล่น/สู้จริงได้แล้ว (ฮีโร่+มินต์+สกิล+มอนสเตอร์จริง, ยึดธงปราสาท Albion โซน 15, กฎเกิด-ออกข้ามฝั่ง A-B เกราะ 5 วิ + กด [F] ออกโซน 16, ซ่อนป้าย NPC แคมป์หลัก, คืนค่ามอน 80 ตัวสมบูรณ์)"
+    "patch_version":  98,
+    "patch_label":  "v2.97",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v98.pck",
+    "sha256":  "357f75dc75e88e68d8297747b2e22fa27185dab867c299ee5f36be87abfdee34",
+    "size_bytes":  12009096,
+    "notes_th":  "เฟส C: เพิ่ม world-space weathering ลายหินปูทั้งแผนที่, แก้หิมะล้นหัวสะพานซากุระ + วางต้นซากุระชมพูพาดสะพานและลานซากุระ, ลบหินก้าวทับทางหิน, เปลี่ยนหินก้าวเกาะปะการังเป็นหินปูนทรายวาดมือ, เพิ่มเสาซากวิหารทะเลทราย (8/8 สะพาน, 80/80 มอน BAD=0, VRAM 98.2 MB)"
 }
