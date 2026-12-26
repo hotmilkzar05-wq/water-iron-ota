@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  99,
-    "patch_label":  "v2.99",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v99.pck",
-    "sha256":  "2851da365db808e6f3c59bbea13e9ad7efd7fc3f732c45ab52b4f549f1313ded",
-    "size_bytes":  12029896,
-    "notes_th":  "อัปเดตใหญ่ v2.99: แยกอินสแตนซ์ 16 โซน + 16 ดันเจี้ยนสมบูรณ์ (ปราสาทชิงดินแดน Albion Z15 + ดันเจี้ยน PvP ข้ามฝั่ง A\u003c-\u003eB Z16 กันวาร์ปหนี/เกราะเกิด 5 วิ/แผนที่ย่อยยุทธวิธีสด) พร้อมยกระดับแท่นผลึกออบซิเดียน หลังคาปราสาท สะพานลาวา และไฟกระถางหิมะ (0 error, สะพาน 8/8, มอน 80/80)"
+    "patch_version":  100,
+    "patch_label":  "v3.11",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v100.pck",
+    "sha256":  "c1dd67cfbe2811a67f516b3f55f71b047c1cfacf4cdaf2b40ca6e2ee132b6d68",
+    "size_bytes":  26946100,
+    "notes_th":  "อัปเดตใหญ่ Path C v3 Masterwork (ครบ 16 โซน + 16 ดันเจี้ยน + 8 โซนโลกเปิด 63 โมเดล Blender + Normal Map + อนุภาค GPU) พร้อมแก้บั๊กครบ 39 จุด (ปุ่ม [F] โซน 16, บอสดันเจี้ยน 16 ดัน, ปุ่มวาร์ปมือถือ/แคมป์, PvP 3D Arena, มือถือ 60/120 FPS)"
 }
