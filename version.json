@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  95,
-    "patch_label":  "v2.94",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v95.pck",
-    "sha256":  "b1dce9d41f771c6c8af1cc3d45457a11e1c9e2297a937a13d0045fafa76c4533",
-    "size_bytes":  11991848,
-    "notes_th":  "แก้ต้นซากุระเปลือกมืด/ทรงง่าม V และพื้นหินซากุระให้กลมกลืนสไตล์ Ghibli, แก้บั๊กแผนที่หลักซ้อนทับโซน 9-16, แก้ VRAM รั่ว -122.7 MB และอัปเกรดบรรยากาศปราสาท Albion/ดันเจี้ยน PvP ข้ามฝั่ง A-B"
+    "patch_version":  96,
+    "patch_label":  "v2.95",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v96.pck",
+    "sha256":  "39ebb250fa987e360057aba54b7b9838c2b7092de5c41a7e85f0ea171ee8f51b",
+    "size_bytes":  11999272,
+    "notes_th":  "เฟส A: ยกระดับลานบัลลังก์น้ำแข็ง (ลานหินน้ำแข็ง+เสาไฟ 4 ต้น+คริสตัล+แก้สามเหลี่ยมขาว), อิกลูหิมะ (ลบมะพร้าว/แก้คำบรรยาย), ลาวาภูเขาไฟ+แสงสะท้อนสะพาน+ค่ายเตาหลอม, ฟองคลื่นริมน้ำตก, ทั่งเหล็กท่าเรือ (8/8 สะพาน, 80/80 มอน BAD=0)"
 }
