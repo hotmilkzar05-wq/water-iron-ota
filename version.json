@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  101,
-    "patch_label":  "v3.12",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v101.pck",
-    "sha256":  "9f40f46d34f36134c166b2e97d857093a65f537cd13c32b7935bc23dcad211e9",
-    "size_bytes":  26946740,
-    "notes_th":  "แก้ด่วนอาการค้างจอสีเทาบน iPhone/Android ทุกรุ่น + เพิ่มความลื่นมือถือ (ปิด Outline 2 รอบ \u0026 Normal Map ในโหมดมือถือ, ล้างแคช VRAM โซน 9-16/ดันเจี้ยน, หยุดลูป Open World ตอนอยู่ในดันเจี้ยน)"
+    "patch_version":  102,
+    "patch_label":  "v3.13",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v102.pck",
+    "sha256":  "1b3f2573553cf42e91bce6d7cddf5fdb1c0d32e446b8025550605db092f847f1",
+    "size_bytes":  26951828,
+    "notes_th":  "อัปเดตชุดเพิ่มความลื่นมือถือเต็มรูปแบบ (โหลดโลกเปิดแบบ Time-slice ไม่ค้างตอน 24%, ลด VRAM ดันเจี้ยน/หน้าโหลด, ลดภาระ GPU พื้นดิน \u0026 อนุภาค, เร่งความลื่น PvP 10v10 + Thermal Guard)"
 }
