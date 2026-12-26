@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  98,
-    "patch_label":  "v2.97",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v98.pck",
-    "sha256":  "357f75dc75e88e68d8297747b2e22fa27185dab867c299ee5f36be87abfdee34",
-    "size_bytes":  12009096,
-    "notes_th":  "เฟส C: เพิ่ม world-space weathering ลายหินปูทั้งแผนที่, แก้หิมะล้นหัวสะพานซากุระ + วางต้นซากุระชมพูพาดสะพานและลานซากุระ, ลบหินก้าวทับทางหิน, เปลี่ยนหินก้าวเกาะปะการังเป็นหินปูนทรายวาดมือ, เพิ่มเสาซากวิหารทะเลทราย (8/8 สะพาน, 80/80 มอน BAD=0, VRAM 98.2 MB)"
+    "patch_version":  99,
+    "patch_label":  "v2.99",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v99.pck",
+    "sha256":  "2851da365db808e6f3c59bbea13e9ad7efd7fc3f732c45ab52b4f549f1313ded",
+    "size_bytes":  12029896,
+    "notes_th":  "อัปเดตใหญ่ v2.99: แยกอินสแตนซ์ 16 โซน + 16 ดันเจี้ยนสมบูรณ์ (ปราสาทชิงดินแดน Albion Z15 + ดันเจี้ยน PvP ข้ามฝั่ง A\u003c-\u003eB Z16 กันวาร์ปหนี/เกราะเกิด 5 วิ/แผนที่ย่อยยุทธวิธีสด) พร้อมยกระดับแท่นผลึกออบซิเดียน หลังคาปราสาท สะพานลาวา และไฟกระถางหิมะ (0 error, สะพาน 8/8, มอน 80/80)"
 }
