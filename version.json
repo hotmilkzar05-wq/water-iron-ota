@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  94,
-    "patch_label":  "v2.93",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v94.pck",
-    "sha256":  "cbba3f3738fbcc9e297b4480c192464d1959b1a5e3732f7a4ad70e10c59ab527",
-    "size_bytes":  11977608,
-    "notes_th":  "เฟส 1+2: เทกซ์เจอร์วาดมือ Ghibli 4 ใบใหม่ (เตาหลอมศิลาอัคนี, พื้นเถ้าถ่าน, หิมะ, หินกรวด), แก้หินก้าวปะการัง \u0026 ขอบช่อง R, เพิ่มแคตตาล็อก 16 โซน/16 ดันเจี้ยน + ต้นแบบโซน 15 ปราสาท Albion \u0026 โซน 16 ดันเจี้ยน PvP ข้ามฝั่ง A↔B (สะพาน 8/8, มอน 80/80 BAD=0, VRAM 94.1 MB)"
+    "patch_version":  95,
+    "patch_label":  "v2.94",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v95.pck",
+    "sha256":  "b1dce9d41f771c6c8af1cc3d45457a11e1c9e2297a937a13d0045fafa76c4533",
+    "size_bytes":  11991848,
+    "notes_th":  "แก้ต้นซากุระเปลือกมืด/ทรงง่าม V และพื้นหินซากุระให้กลมกลืนสไตล์ Ghibli, แก้บั๊กแผนที่หลักซ้อนทับโซน 9-16, แก้ VRAM รั่ว -122.7 MB และอัปเกรดบรรยากาศปราสาท Albion/ดันเจี้ยน PvP ข้ามฝั่ง A-B"
 }
