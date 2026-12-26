@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  90,
-    "patch_label":  "v2.89",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v90.pck",
-    "sha256":  "c808980b6752e118b62310ca58e4b1e210c013ec0663e97856f974369da9ba61",
-    "size_bytes":  9562144,
-    "notes_th":  "Map Round B: add 28 monsters across Ember (Lv.31-39), Sakura (Lv.41-49), Coral (Lv.51-59) \u0026 Desert (Lv.61-69) -\u003e 80 total, 0 MB extra VRAM, all 28 verified clear"
+    "patch_version":  91,
+    "patch_label":  "v2.90",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v91.pck",
+    "sha256":  "f73e1322f5202bebbada0580384b10419247a21cb567804b198e1848d0438dc7",
+    "size_bytes":  9562432,
+    "notes_th":  "จัดระยะเสาไม้เพลิงและบอนไซปะการัง + กันป้ายชื่อ NPC และตัวเลขดาเมจทับแถบ HUD ด้านบน (ผ่านสะพาน 8/8, คะแนนศิลป์ 4.78→5.77/10)"
 }
