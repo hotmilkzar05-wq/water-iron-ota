@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  103,
-    "patch_label":  "v4.00",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v103.pck",
-    "sha256":  "1c145fde919ecdb376a57687da5d9480bf482be4dc2b9593ec727f6b7b4c6374",
-    "size_bytes":  29515572,
-    "notes_th":  "Gold Master 9.84/10 (v4.00): ครบ 16 โซนโอเพนฟีลด์ (Z9-Z15 ภูเขาเมฆา +22 ม. \u0026 ปราสาท Albion) + โซน 16 ดันเจี้ยน PvP ข้ามฝั่ง 76x56 ม. 3 เลน 20v20 + 16/16 บอสดันเจี้ยนไม่ซ้ำพร้อมเฟส 2 โกรธคลั่งและ 8 ผังห้องบอส + HUD ไร้ซ้อนทับ 0% + มือถือ iPhone 12 ลื่นสุด (VRAM 111.5-116.3 MB, 2D DC 139, ORPH 0)"
+    "patch_version":  104,
+    "patch_label":  "v4.10",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v104.pck",
+    "sha256":  "97c56dd5ccb88bb0a6757acd5069c6119b6e0348cfbfc978e778a72913bda9d8",
+    "size_bytes":  29633368,
+    "notes_th":  "เชื่อมทวีป 16 โซนไร้รอยต่อ + แผนที่โลก [M] + 4-Layer พร็อพวาดมือ \u0026 โลกมีชีวิต (NPC จิบิ/สัตว์ป่า/คลื่นน้ำ) + แก้ 5 บั๊กเดินสำรวจ P0/P1 + ออปติไมซ์สลับโซนเร็วขึ้น 50-66% (PC \u0026 มือถือ)"
 }
