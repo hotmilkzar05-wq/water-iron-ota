@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  110,
-    "patch_label":  "v5.1.0",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v110.pck",
-    "sha256":  "36327c185734aceae6068039b617e09db91da9bb7068e4296dfd5d2553e13b81",
-    "size_bytes":  30471848,
-    "notes_th":  ""
+    "patch_version":  111,
+    "patch_label":  "v5.2.0",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v111.pck",
+    "sha256":  "effad34457b2d8e79a3ab9a3ee17d2bebbdb835da452ec5534f76dcebd36336e",
+    "size_bytes":  30801452,
+    "notes_th":  "เพิ่มโหมด GM ในตั้งค่า (ระบบ \u0026 โหมด) พร้อมทวีป 16 โซนเชื่อมต่อไร้รอยต่อ มินิแมปเลื่อนตาม 1:1 และขุนเขาเมเปิล Z9 โฉมใหม่"
 }
