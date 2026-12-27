@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  106,
-    "patch_label":  "v4.12",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v106.pck",
-    "sha256":  "5efff32e2d930e01e50147f3db67439e9d57e24cfda4099abcee7ec862963b29",
-    "size_bytes":  30234264,
-    "notes_th":  "ยกระดับมหานครหลวง Z12 3 ระดับชั้นสุดอลังการ (พระราชวัง 5 ยอด 26.5 ม. + บันไดพรมแดงทอง + น้ำพุหุ่นเหล็กไหลทองคำ + 12 ตึกแถวยุโรป + โรงหลอมหุ่นเหล็กไหลต้นแบบ) + ทวีปอินทรีย์ธรรมชาติ 16 โซน + สตรีมมิ่งพรีวอร์มโซนข้างเคียง + เมนูวาร์ป 1-\u003e16 ทัชลื่นไร้บั๊กบนมือถือ"
+    "patch_version":  107,
+    "patch_label":  "v5.0",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v107.pck",
+    "sha256":  "ac5a423c6046378f4d41db1001d0d56a0eeb924c96f9c150d53f42f4071fa902",
+    "size_bytes":  30390224,
+    "notes_th":  ""
 }
