@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  107,
-    "patch_label":  "v5.0",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v107.pck",
-    "sha256":  "ac5a423c6046378f4d41db1001d0d56a0eeb924c96f9c150d53f42f4071fa902",
-    "size_bytes":  30390224,
+    "patch_version":  108,
+    "patch_label":  "v5.0.1",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v108.pck",
+    "sha256":  "cbed98bf847fa0781490b78d5b44bf0f02c52bf1530cb6c98838a8dfbdb95415",
+    "size_bytes":  30392752,
     "notes_th":  ""
 }
