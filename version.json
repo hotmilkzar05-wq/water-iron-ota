@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  111,
-    "patch_label":  "v5.2.0",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v111.pck",
-    "sha256":  "effad34457b2d8e79a3ab9a3ee17d2bebbdb835da452ec5534f76dcebd36336e",
-    "size_bytes":  30801452,
-    "notes_th":  "เพิ่มโหมด GM ในตั้งค่า (ระบบ \u0026 โหมด) พร้อมทวีป 16 โซนเชื่อมต่อไร้รอยต่อ มินิแมปเลื่อนตาม 1:1 และขุนเขาเมเปิล Z9 โฉมใหม่"
+    "patch_version":  112,
+    "patch_label":  "v5.3.0",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v112.pck",
+    "sha256":  "227601b224b812c2765ac9a75fabdd342106fac423665b37cd647e3e13b72725",
+    "size_bytes":  30825292,
+    "notes_th":  "v5.3.0: seamless 16-zone continent, snow rim fade Z11/Z16, theme dressing Z9-Z16, mobile UI zero-overlap, Z12 sightline \u0026 bounty title fix (15/15 bridges, 177/177 mobs, GM 1150 PASS)"
 }
