@@ -1,9 +1,9 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  104,
-    "patch_label":  "v4.10",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v104.pck",
-    "sha256":  "97c56dd5ccb88bb0a6757acd5069c6119b6e0348cfbfc978e778a72913bda9d8",
-    "size_bytes":  29633368,
-    "notes_th":  "เชื่อมทวีป 16 โซนไร้รอยต่อ + แผนที่โลก [M] + 4-Layer พร็อพวาดมือ \u0026 โลกมีชีวิต (NPC จิบิ/สัตว์ป่า/คลื่นน้ำ) + แก้ 5 บั๊กเดินสำรวจ P0/P1 + ออปติไมซ์สลับโซนเร็วขึ้น 50-66% (PC \u0026 มือถือ)"
+    "patch_version":  105,
+    "patch_label":  "v4.11",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v105.pck",
+    "sha256":  "9ee75757d08480a416de5a635de68feb6c1cc88d0ef34524a18730d5c7685fc0",
+    "size_bytes":  29649964,
+    "notes_th":  "ปรับโฉมเมนูวาร์ปมือถือแบบ 2 คอลัมน์แบ่งแท็บปุ่มใหญ่แตะง่าย+เลื่อนนิ้วลื่นไม่ติดปุ่ม + ขยายตัวหนังสือเควสมือถือให้ใหญ่ชัด (16-17px ขอบดำ) + แผนที่โลก 16 โซนรองรับทัชมือถือเต็มรูปแบบ"
 }
