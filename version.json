@@ -1,9 +1,10 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  112,
-    "patch_label":  "v5.3.0",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/main/patch_v112.pck",
-    "sha256":  "227601b224b812c2765ac9a75fabdd342106fac423665b37cd647e3e13b72725",
-    "size_bytes":  30825292,
-    "notes_th":  "v5.3.0: seamless 16-zone continent, snow rim fade Z11/Z16, theme dressing Z9-Z16, mobile UI zero-overlap, Z12 sightline \u0026 bounty title fix (15/15 bridges, 177/177 mobs, GM 1150 PASS)"
+    "patch_version":  113,
+    "patch_label":  "v5.4.0",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/f23b3308fe01a5933fde5f685061583bb76942ef/patch_v113.pck",
+    "pck_commit_sha":  "f23b3308fe01a5933fde5f685061583bb76942ef",
+    "sha256":  "446cbac49f637017e3b887cfb37e02c1c729cb25a29575ae0f84304b4e9424fa",
+    "size_bytes":  33355672,
+    "notes_th":  "ยกระดับทวีปผืนเดียว 26 โซนย่อย: แก้บึงหิ่งห้อย Z10 เป็นคลื่นแสงอินทรีย์ใสไร้รอยต่อ, คืนรั้วขาวสะพานปะการัง Z1 ให้ตรง PC 1:1, เพิ่มนักชงชาศาลาเมเปิล Z9 บนมือถือพร้อมบทพูดไทย, แก้ป้ายชื่อมินต์ไม่ซ้อน NPC ทั่วทวีป, เปิดช่องเชือกสะพาน Z1, อัปเดตแผนที่โลกและแชทมือถือปุ่มใหญ่ 40px, ลด Draw Calls มือถือครบทั้ง 26/26 โซน (92-148 DC / เกตสูงสุด 158 DC) และคุม VRAM นิ่ง 0.00 MB leak"
 }
