@@ -1,10 +1,10 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  120,
-    "patch_label":  "v7.2.0",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/1d23f11af9110ae25fb2c29eea598c7a955c3d4f/patch_v120.pck",
-    "pck_commit_sha":  "1d23f11af9110ae25fb2c29eea598c7a955c3d4f",
-    "sha256":  "38a359658b2302149e21b4649d414f5be0b705fe460a8da17dbef1d9cbf2950c",
-    "size_bytes":  34583500,
-    "notes_th":  "แก้บั๊กเดินสำรวจจริงครบ 13 โซน: แก้วาร์ปแล้วติดและคลิกเดินล็อกในโซนนอก, กดเมชพื้นซ้อนทับแก้เดินมุดใต้พื้น 7 รอยต่อ, ปรับปากสะพานข้ามโซนให้ลื่น 130/130 เลน + ป้ายบอกทางครบ, ปิดซอกหลงทาง/มุมอับทุกโซน (ผ่าน Q10 9.3/10, Q11 9.8/10)"
+    "patch_version":  121,
+    "patch_label":  "v7.3.0",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/4108bfea1bcc0815805fa5a622f4e95bbae85ab4/patch_v121.pck",
+    "pck_commit_sha":  "4108bfea1bcc0815805fa5a622f4e95bbae85ab4",
+    "sha256":  "aada4e0911edaa46ff25a930f0a3b1d72e0fc0628f8ab8cd89fb730511311366",
+    "size_bytes":  35082580,
+    "notes_th":  "อัปเกรดระบบต้นไม้ 3D AAA (Blender 5.3 MultiMesh 12 สายพันธุ์) + แก้บั๊กต้นไม้แวป/หายบนมือถือ 100% (Zero Pop-In) + เติมพื้นที่โล่งครบทั้ง 13 โซน Z01–Z13 (Z10 ไม้เหล็กไหลไหม้ดำมีรอยถ่านเรืองแสง, Z11 สนหิมะทรงกรวย, Z03 คืนซากเรือและเปิดมุมบอสคราเคน, X-Ray ทะลุต้นไม้ทั้งฮีโร่และมินต์, ปิดรอยต่อทะเล Z04–Z06–Z07 \u0026 เกลี่ยไบโอม Z06–Z09, ผ่านตรวจอิสระ 7/7 ฝ่าย 10/10)"
 }
