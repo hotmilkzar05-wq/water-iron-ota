@@ -1,10 +1,10 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  119,
-    "patch_label":  "v7.1.0",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/2b776a7db98769ba4914831bb20d8bc37fdfbeea/patch_v119.pck",
-    "pck_commit_sha":  "2b776a7db98769ba4914831bb20d8bc37fdfbeea",
-    "sha256":  "e6ae14a57a59c8c0f83a39007c686f5c37fe38b1c8ff8666623f155434af46e2",
-    "size_bytes":  34573708,
-    "notes_th":  "อัปเดตระบบควบคุมและเลย์เอาต์ปุ่มกด v7.1.0: ปรับแนวโค้งปุ่มมือถือพ้นขอบล่าง Home Bar, กันพลาดนิ้วระหว่างปุ่มสกิล, ปุ่มโต้ตอบมือถือเอื้อมถึงด้วยโป้งขวา, จอยสติ๊กอนาล็อกคุมความเร็วเดิน, กล่องแชทยกหลบคีย์บอร์ดเสมือน, ซ่อนปุ่มสัมผัสหลังหน้าต่างแผนที่/วาร์ป และแยกปุ่ม [F] คุย/โต้ตอบ ออกจาก [V] ยาฮีล + ตีอยู่กับที่ Shift+คลิกซ้ายบน PC"
+    "patch_version":  120,
+    "patch_label":  "v7.2.0",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/1d23f11af9110ae25fb2c29eea598c7a955c3d4f/patch_v120.pck",
+    "pck_commit_sha":  "1d23f11af9110ae25fb2c29eea598c7a955c3d4f",
+    "sha256":  "38a359658b2302149e21b4649d414f5be0b705fe460a8da17dbef1d9cbf2950c",
+    "size_bytes":  34583500,
+    "notes_th":  "แก้บั๊กเดินสำรวจจริงครบ 13 โซน: แก้วาร์ปแล้วติดและคลิกเดินล็อกในโซนนอก, กดเมชพื้นซ้อนทับแก้เดินมุดใต้พื้น 7 รอยต่อ, ปรับปากสะพานข้ามโซนให้ลื่น 130/130 เลน + ป้ายบอกทางครบ, ปิดซอกหลงทาง/มุมอับทุกโซน (ผ่าน Q10 9.3/10, Q11 9.8/10)"
 }
