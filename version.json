@@ -1,10 +1,10 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  123,
-    "patch_label":  "v7.5.0",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/6b405a177fb54f7d79f4d6e32b85702d4f499107/patch_v123.pck",
-    "pck_commit_sha":  "6b405a177fb54f7d79f4d6e32b85702d4f499107",
-    "sha256":  "3035930b961b1b7d1458f518541e9e5acbc22455c6f32cb5e11d80b2aa6a2ad0",
-    "size_bytes":  32116120,
-    "notes_th":  "อัปเกรดโลกทวีป 13 ด่าน (v7.5.0 · Commit daac4bd): ยุบรวมต้นไม้ทั้ง 13 โซน (Z01–Z13) ใช้ระบบ BiomeKit การ์ดใบสีน้ำ MultiMesh ชุดเดียวกับอ่าวมรกต (ถอดต้นไม้ .glb ก้อนทึบ 100%, ลด VRAM \u0026 DC), ปรับเห็ดป่า Z05 เป็นสีน้ำจุดครีมด้านพร้อมขวดยาแก้วคอดคอจุกไม้ก๊อก, เคลียร์มุมบังปากถ้ำ Z02 และปิดมุมฟ้า NW/NE ของ Z11 พร้อมหน้าผาธารน้ำแข็งหลายชั้นและฟองคลื่นริมฝั่ง, เก็บรอยต่อครบทั้ง 13/13 เส้น (ลบกล่องดำ BoxMesh หลง, แก้หนามหญ้า Z08–Z13/Z10–Z13, ย้ายซุ้มประตูชัย Z06 ไปหัวสะพาน Z13, Triplanar UV กันลายผาชันยืด Z04/Z08/Z09, สายเคเบิลทอง Z11–Z12 โค้งเนียน 20 ช่วง) + รีเบกแผนที่โลกและมินิแมพ Earth-13 + ผ่านเกต OpenGL3 ครบ (BYPASS 106/106, ARCH_SANITY PASS, POPIN 0/0/0, BFS 100%, 20v20 p95=13.9ms, static_vram=121.7MB, static_dc3d=153)"
+    "patch_version":  124,
+    "patch_label":  "v7.5.1",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/bb7ce0a40dcad57941d968f8290d4b3caedd97c5/patch_v124.pck",
+    "pck_commit_sha":  "bb7ce0a40dcad57941d968f8290d4b3caedd97c5",
+    "sha256":  "c568363801abad4dae8c3ee97a3a068b3c05e25052c15380363e6dd3d5ea8a1d",
+    "size_bytes":  32132600,
+    "notes_th":  "แพตช์ v7.5.1 (Commit ade66a6) — อุดช่องเดินทะลุ \u0026 ขอบผาชัดเจน \u0026 ป้ายนำทาง/แผนที่โลกครบ 13 โซน: (1) อุดช่องเดินทะลุ Physics ด้วยตาราง PARAPET_WALL_SEGS + segment-sweep กันวาร์ป/เดินทะลุกำแพง Z13 curtain wall ×2, ทางเชื่อม Z07→Z08, ปีกกำแพง Z11 ×2, ราวหินอ่อน Z12 ×6+ และขอบลานยกสูงทั้ง 12 ลาน Z03–Z13 (PARAPET_CLIP 0/71, Z13_CURTAIN_WALL 0, CLIFF_SNAP 0, BFS 100.0% disc=0) + ขยับแท่นเฟือง/เสารอก Z13 พ้นซ้อนทับ + ย้ายมอน Z13 เข้าลานในป้อม (2) ยกความสูงราวกันตก/ขอบยื่น fascia/เขื่อนหินคูเมือง Z13/แนวราวลาวา Z10, แยกสีผนังเข้มตัดพื้นแดด Z04, หินชนวนเข้มตัดหิมะ Z11 และเช็ก NPC ครบ 25 ตัว (MOBS 132 bad=0) (3) แก้ป้ายทางออก 3D ชี้ออกถูกทิศ + ป้าย (ทางตัน) Z03/Z05/Z12 + ป้าย ☠ สุสาน PvP A↔B หลังปราสาท Z13 + แก้บั๊ก to_int เตือนเลเวล Dynamic ตามเลเวลจริงผู้เล่น + ป้ายทางออกบนมินิแมพทุกโซน + แผนที่โลกสีหมุดตรง Legend/เลเวล Z02 8–20/หมุด PvP ไร้ซ้อนทับ + ซ่อนกล่องปุ่มบังคับ Lv.5+ และย่อกล่องเควสไม่บังบันได (ผ่าน QA Read-Only 4/4 ฝ่าย P0=0 P1=0, static_dc3d=153, static_vram=122.9MB, 20v20 p95=13.4ms)"
 }
