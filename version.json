@@ -1,10 +1,10 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  121,
-    "patch_label":  "v7.3.0",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/4108bfea1bcc0815805fa5a622f4e95bbae85ab4/patch_v121.pck",
-    "pck_commit_sha":  "4108bfea1bcc0815805fa5a622f4e95bbae85ab4",
-    "sha256":  "aada4e0911edaa46ff25a930f0a3b1d72e0fc0628f8ab8cd89fb730511311366",
-    "size_bytes":  35082580,
-    "notes_th":  "อัปเกรดระบบต้นไม้ 3D AAA (Blender 5.3 MultiMesh 12 สายพันธุ์) + แก้บั๊กต้นไม้แวป/หายบนมือถือ 100% (Zero Pop-In) + เติมพื้นที่โล่งครบทั้ง 13 โซน Z01–Z13 (Z10 ไม้เหล็กไหลไหม้ดำมีรอยถ่านเรืองแสง, Z11 สนหิมะทรงกรวย, Z03 คืนซากเรือและเปิดมุมบอสคราเคน, X-Ray ทะลุต้นไม้ทั้งฮีโร่และมินต์, ปิดรอยต่อทะเล Z04–Z06–Z07 \u0026 เกลี่ยไบโอม Z06–Z09, ผ่านตรวจอิสระ 7/7 ฝ่าย 10/10)"
+    "patch_version":  122,
+    "patch_label":  "v7.4.0",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/85f2e0ec06db1ffb337d94fb17784006bf150b21/patch_v122.pck",
+    "pck_commit_sha":  "85f2e0ec06db1ffb337d94fb17784006bf150b21",
+    "sha256":  "2dc3c9df35aa812eb74889818d9f8cf7cc090b7ad26c965c2d4b072fb8a3f2be",
+    "size_bytes":  32040376,
+    "notes_th":  "ยกเครื่องสถาปัตยกรรมและสิ่งปลูกสร้าง Blender 5.3 AAA ใหม่ครบ 33 หลัง (2 Shared Ghibli Trim Sheets + Building Shader แสงหน้าต่าง/เตาหลอม/คริสตัลเรืองแสง + Hero/Mint X-Ray + MultiMesh Batching ครบ Z03–Z13): แก้บันไดกลับด้าน Z04/Z05, แยกศาลาเมเปิล Z07 กับโรงอาบน้ำออนเซ็น Z08 ไม่ซ้ำกัน, พระราชวัง 5 ยอด \u0026 เรือกอนโดลา Z06, โรงสีน้ำฐานหิน Z07, ซุ้มถ้ำหินปูนเห็ดเรืองแสง Z05, โรงงานเหล็กพ้นลาวา \u0026 เฟืองยักษ์ Z10, อิกลูอบอุ่นและซุ้มผลึกน้ำแข็ง Z11, วิหารมังกรทอง Z12, ปราสาท Albion \u0026 แท่นชิงธงเหยียบเดินได้ Z13 + 20v20 4-Slice AI ลื่น 60 FPS (p95 \u003c 14ms) + ลดขนาดแพ็กเกจ OTA ลง -4.5 MB (ผ่านตรวจอิสระ 8/8 ฝ่าย 0 P0/P1/P2)"
 }
