@@ -1,10 +1,10 @@
 {
     "base_build":  "2026.12.16-ios-v2",
-    "patch_version":  124,
-    "patch_label":  "v7.5.1",
-    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/bb7ce0a40dcad57941d968f8290d4b3caedd97c5/patch_v124.pck",
-    "pck_commit_sha":  "bb7ce0a40dcad57941d968f8290d4b3caedd97c5",
-    "sha256":  "c568363801abad4dae8c3ee97a3a068b3c05e25052c15380363e6dd3d5ea8a1d",
-    "size_bytes":  32132600,
-    "notes_th":  "แพตช์ v7.5.1 (Commit ade66a6) — อุดช่องเดินทะลุ \u0026 ขอบผาชัดเจน \u0026 ป้ายนำทาง/แผนที่โลกครบ 13 โซน: (1) อุดช่องเดินทะลุ Physics ด้วยตาราง PARAPET_WALL_SEGS + segment-sweep กันวาร์ป/เดินทะลุกำแพง Z13 curtain wall ×2, ทางเชื่อม Z07→Z08, ปีกกำแพง Z11 ×2, ราวหินอ่อน Z12 ×6+ และขอบลานยกสูงทั้ง 12 ลาน Z03–Z13 (PARAPET_CLIP 0/71, Z13_CURTAIN_WALL 0, CLIFF_SNAP 0, BFS 100.0% disc=0) + ขยับแท่นเฟือง/เสารอก Z13 พ้นซ้อนทับ + ย้ายมอน Z13 เข้าลานในป้อม (2) ยกความสูงราวกันตก/ขอบยื่น fascia/เขื่อนหินคูเมือง Z13/แนวราวลาวา Z10, แยกสีผนังเข้มตัดพื้นแดด Z04, หินชนวนเข้มตัดหิมะ Z11 และเช็ก NPC ครบ 25 ตัว (MOBS 132 bad=0) (3) แก้ป้ายทางออก 3D ชี้ออกถูกทิศ + ป้าย (ทางตัน) Z03/Z05/Z12 + ป้าย ☠ สุสาน PvP A↔B หลังปราสาท Z13 + แก้บั๊ก to_int เตือนเลเวล Dynamic ตามเลเวลจริงผู้เล่น + ป้ายทางออกบนมินิแมพทุกโซน + แผนที่โลกสีหมุดตรง Legend/เลเวล Z02 8–20/หมุด PvP ไร้ซ้อนทับ + ซ่อนกล่องปุ่มบังคับ Lv.5+ และย่อกล่องเควสไม่บังบันได (ผ่าน QA Read-Only 4/4 ฝ่าย P0=0 P1=0, static_dc3d=153, static_vram=122.9MB, 20v20 p95=13.4ms)"
+    "patch_version":  125,
+    "patch_label":  "v7.5.2",
+    "pck_url":  "https://raw.githubusercontent.com/hotmilkzar05-wq/water-iron-ota/e16bc732d1bbcdfd24bcb4858eb0560021379183/patch_v125.pck",
+    "pck_commit_sha":  "e16bc732d1bbcdfd24bcb4858eb0560021379183",
+    "sha256":  "02556e36992e8f9904b2a3053ff0af14cc59ab8d0454a9c618c20b28de92c74e",
+    "size_bytes":  32132728,
+    "notes_th":  "แพตช์ v7.5.2 (Commit 8aefb51) — ลบกำแพงล่องหนครบทั้ง 4 กลุ่ม: (1) หดกรอบกันราวสะพาน/บันไดล่องหนครบ Z03–Z13 ให้ตรงขอบจริงไม่ล้นคลุมพื้นราบหัว-ท้าย (bw 0.08..0.92 +0.36, st 0.02..0.98 +0.65) (2) แก้รอยต่อ Z01→Z03 (wz \u003e= 10.6) ให้หญ้าราบข้างท่าเรือ (7.5, 9.0) เดินผ่านได้ปกติ โดยคงความนุ่มของรอยต่อ Z01→Z04 (flat_max_dy=0.09) (3) หดแก้มบันได Z09 (x=-91.2, half_t=0.50) เปิดทางเดินหน้าตีนบันได (-90.0, -76.0) (4) ย้ายเสาธง Z13 ไปริมตะวันออกของแท่น (-14.8, -141.0) เปิดทางวิ่งตรงจากสะพานชักขึ้นบันไดป้อม Albion 100% · ผ่านทุกเกต: STAIRS 30/30, SEAMS 63/63, RAILS 52/52, WALK360 144/144, PARAPET_CLIP 0/71, Z13_CURTAIN_WALL 0, CLIFF_SNAP 0, BYPASS 106/106, MOBS 132 bad=0 npcs=25, MOBILE_TOUCH 25/25, VRAM 120.8MB, 20v20 p95=11.4ms"
 }
